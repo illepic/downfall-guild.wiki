@@ -14,6 +14,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
 
 ## Important links
 * [Commonly implemented migration methods: prepareRow(), prepare(), complete(), createStub();](http://drupal.org/node/1132582)
+
 ## Rough Outline
 1. Migrate vocabularies: DONE
 1. Migrate taxonomy terms with hierarchy: Working
