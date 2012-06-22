@@ -15,6 +15,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
 ## Rough Outline
 1. Migrate vocabularies: DONE
 1. Migrate taxonomy terms with hierarchy: Working
+  * Issue: Referencing a parent term before the term exists causes un-hierarchical terms. Stubs should help, but seem to be a little busted.
 1. Migrate users: Not done
 1. Files
 1. The Issue of Image/image_assist
