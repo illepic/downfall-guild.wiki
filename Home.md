@@ -15,12 +15,26 @@ After trying to do a straight upgrade on the existing site, it was determined we
 ## Important links
 * [Commonly implemented migration methods: prepareRow(), prepare(), complete(), createStub();](http://drupal.org/node/1132582)
 
-## Rough Outline
-1. Migrate vocabularies: DONE
-1. Migrate taxonomy terms with hierarchy: Working
+## Migration Outline
+1. Vocabularies: DONE
+1. Taxonomy terms with hierarchy: Working
   * Issue: Referencing a parent term before the term exists causes un-hierarchical terms. Stubs should help, but seem to be a little busted.
-1. Migrate users: Not done
+1. Users: Not done
 1. Files
 1. The Issue of Image/image_assist
   * Use img_assist_convert.php to convert img_assist markup to html
   * This will MOST LIKELY be done in migrate module instead.
+1. Blogs
+  * Will not be OG
+1. Book pages
+  * Will not be OG
+1. Pages
+  * Will not be OG
+1. Stories
+  * Will not be OG
+1. Guild apps
+  * Will not be OG
+1. Organic Groups (Raid Groups)
+1. Image
+1. Forums
+1. Events / Raid Events
