@@ -8,10 +8,15 @@ After trying to do a straight upgrade on the existing site, it was determined we
 * The custom migrate module is migratedf
 * The custom features module is migratedf_features
 
+## Useful commands
+* Use rsync (from within local/htdocs/downfal/d6) to PULL FROM REMOTE: `rsync -zvr illepic@downfallguild.org:webapps/downfall_drupal/ ./`
+* Zip all and hidden files from downfall dir to temp proj folder on server (after ssh in): `tar cvzf ~/projects/df-up/df_files.tar.gz ~/webapps/downfall_drupal/`
+
 ## Rough Outline
-1. Commands useful to pull stuff down
-  * Use rsync (from within local/htdocs/downfal/d6) to PULL FROM REMOTE: `rsync -zvr illepic@downfallguild.org:webapps/downfall_drupal/ ./`
-  * Zip all and hidden files from downfall dir to temp proj folder on server (after ssh in): `tar cvzf ~/projects/df-up/df_files.tar.gz ~/webapps/downfall_drupal/`
+1. Migrate vocabularies: DONE
+1. Migrate taxonomy terms with hierarchy: Working
+1. Migrate users: Not done
+1. Files
 1. The Issue of Image/image_assist
   * Use img_assist_convert.php to convert img_assist markup to html
   * This will MOST LIKELY be done in migrate module instead.
