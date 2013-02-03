@@ -19,24 +19,18 @@ After trying to do a straight upgrade on the existing site, it was determined we
 
 [See the list here for D2D migrations (bottom).](http://drupal.org/node/1813498)
 
-1. Input formats
-  * DONE
-1. Role migration
-  * DONE
-1. User migration
-  * DONE
-1. File migration
-  * DONE
-1. User Picture migration
-  * DONE
-1. Taxonomy term migration
-  * DONE
+1. Input formats - DONE
+1. Role migration - DONE
+1. User migration - DONE
+1. File migration - DONE
+1. User Picture migration - DONE
+1. Taxonomy term migration - DONE
 1. Node migration
     - Blogs - DONE
     - Pages
     - Stories
     - Guild apps
-    - Forum Posts - DONE, a little re-org is necessary.
+    - Forum Posts - DONE, a little re-org is necessary (at term level).
     - Events
     - Book pages - All content comes over BUT Hierarchy is not. [Quickly re-order book hierarchy here.](http://d7.local.downfallguild.org/#overlay=admin/content/book/2854)
     - Images (nodes from Image module)
