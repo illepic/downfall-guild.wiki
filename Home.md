@@ -19,8 +19,8 @@ After trying to do a straight upgrade on the existing site, it was determined we
 
 [See the list here for D2D migrations (bottom).](http://drupal.org/node/1813498)
 
-- [ ] a task list itemInput formats
-  * DONE
+- [ ] Input formats
+
 1. Role migration
   * DONE
 1. User migration
