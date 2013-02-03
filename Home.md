@@ -32,20 +32,26 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. Taxonomy term migration
   * DONE
 1. Node migration
-  * Blogs 
-    1. DONE
-  * Pages
-  * Stories
-  * Guild apps
-  * Forum Posts
-  * Events
-  * Book pages
-    1. All content comes over BUT
-    1. Hierarchy is not (may just do by hand)
-  * Images (nodes from Image module)
-    1. The Issue of Image/image_assist
-      * img_assist_convert.php is a good start to convert img_assist markup to html
-      * This will MOST LIKELY be done in migrate module instead.
-  * Organic Groups (raids)
-1. Comment migration
+    - Blogs - DONE
+    - Pages
+    - Stories
+    - Guild apps
+    - Forum Posts - DONE, a little re-org is necessary.
+    - Events
+    - Book pages - All content comes over BUT Hierarchy is not. [Quickly re-order book hierarchy here.](http://d7.local.downfallguild.org/#overlay=admin/content/book/2854)
+    - Images (nodes from Image module)
+        - The image_assist
+            - img_assist_convert.php is a good start to convert img_assist markup to html
+            - This will MOST LIKELY be done in migrate module instead.
+    - Organic Groups (raids)
+1. Comment migration - ALL COMMENTS NEED image_assist solved first (so all Image migrated)
+    - Blog
+    - Pages
+    - Stories
+    - Guild apps
+    - Forums posts
+    - Events
+    - Book pages
+    - Images
+    - Organic groups
 1. Menu migration
