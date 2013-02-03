@@ -19,12 +19,18 @@ After trying to do a straight upgrade on the existing site, it was determined we
 
 [See the list here for D2D migrations (bottom).](http://drupal.org/node/1813498)
 
+- [ ] a task list itemInput formats
+  * DONE
 1. Role migration
+  * DONE
 1. User migration
+  * DONE
 1. File migration
+  * DONE
 1. Picture migration
+  * DONE
 1. Taxonomy term migration
-1. Adjust query
+  * DONE
 1. Node migration
   * Blogs
   * Pages
@@ -32,6 +38,8 @@ After trying to do a straight upgrade on the existing site, it was determined we
   * Guild apps
   * Forum Posts
   * Events
+  * Book pages
+    1. All content comes over
   * Images (nodes from Image module)
     1. The Issue of Image/image_assist
       * Use img_assist_convert.php to convert img_assist markup to html
