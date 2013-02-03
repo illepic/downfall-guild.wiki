@@ -19,15 +19,15 @@ After trying to do a straight upgrade on the existing site, it was determined we
 
 [See the list here for D2D migrations (bottom).](http://drupal.org/node/1813498)
 
-- [ ] Input formats
-
+1. Input formats
+  * DONE
 1. Role migration
   * DONE
 1. User migration
   * DONE
 1. File migration
   * DONE
-1. Picture migration
+1. User Picture migration
   * DONE
 1. Taxonomy term migration
   * DONE
@@ -40,6 +40,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
   * Events
   * Book pages
     1. All content comes over
+    1. However, hierarchy is not (may just do by hand)
   * Images (nodes from Image module)
     1. The Issue of Image/image_assist
       * Use img_assist_convert.php to convert img_assist markup to html
