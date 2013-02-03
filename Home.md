@@ -33,14 +33,15 @@ After trying to do a straight upgrade on the existing site, it was determined we
   * DONE
 1. Node migration
   * Blogs
+    * DONE
   * Pages
   * Stories
   * Guild apps
   * Forum Posts
   * Events
   * Book pages
-    1. All content comes over
-    1. However, hierarchy is not (may just do by hand)
+    1. All content comes over BUT
+    1. Hierarchy is not (may just do by hand)
   * Images (nodes from Image module)
     1. The Issue of Image/image_assist
       * Use img_assist_convert.php to convert img_assist markup to html
