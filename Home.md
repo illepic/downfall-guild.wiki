@@ -1,9 +1,9 @@
 Downfallguild.org is moving from Drupal 6 to Drupal 7! This project will help manage that.
 
-It’s time to make downfallguild.org realize a lot more of it’s potential. Being primarily a World of Warcraft guild-focused site these last 5 years, downfallguild.org needs to start transitioning to a post-WoW gaming community. With a forming consensus that WoW may be heading into its twilight, downfallguild.org needs to adapt and grow with the community. For the site, this growth includes features like being able to choose what games you’re a part of (choosing a “context” for the site), more ways to indicate what characters you play, and better raid/group utilities.
+It’s time to make downfallguild.org realize a lot more of it’s potential. We're moving to Drupal 7 and the primary goal is to migrate content, refactor functionality and simplify across the board.
 
 ## Approach
-After trying to do a straight upgrade on the existing site, it was determined we'd port content into a fresh Drupal 7 install instead. Mainly using the [Migrate](http://www.drupal.org/project/migrate) module and [Features](http://www.drupal.org/project/features), we can build up a much cleaner platform - and remove 5 years of cruft and fluff.
+After trying to do a straight upgrade on the existing site, it was determined we'd port content into a fresh Drupal 7 install instead. Mainly using the [Migrate](http://www.drupal.org/project/migrate), [Migrate D2D](http://drupal.org/project/migrate_d2d), and [Features](http://www.drupal.org/project/features), we can build up a much cleaner platform - and remove 5 years of cruft and fluff.
 
 * The custom migrate module is migratedf
 * The custom features module is migratedf_features
@@ -16,25 +16,26 @@ After trying to do a straight upgrade on the existing site, it was determined we
 * [Commonly implemented migration methods: prepareRow(), prepare(), complete(), createStub();](http://drupal.org/node/1132582)
 
 ## Migration Outline
-1. Vocabularies: DONE
-1. Taxonomy terms with hierarchy: Working
-  * Issue: Referencing a parent term before the term exists causes un-hierarchical terms. Stubs should help, but seem to be a little busted.
-1. Users: Not done
-1. Files
-1. The Issue of Image/image_assist
-  * Use img_assist_convert.php to convert img_assist markup to html
-  * This will MOST LIKELY be done in migrate module instead.
-1. Blogs
-  * Will not be OG
-1. Book pages
-  * Will not be OG
-1. Pages
-  * Will not be OG
-1. Stories
-  * Will not be OG
-1. Guild apps
-  * Will not be OG
-1. Organic Groups (Raid Groups)
-1. Image
-1. Forums
-1. Events / Raid Events
+
+[See the list here for D2D migrations (bottom).](http://drupal.org/node/1813498)
+
+1. Role migration
+1. User migration
+1. File migration
+1. Picture migration
+1. Taxonomy term migration
+1. Adjust query
+1. Node migration
+  * Blogs
+  * Pages
+  * Stories
+  * Guild apps
+  * Forum Posts
+  * Events
+  * Images (nodes from Image module)
+    1. The Issue of Image/image_assist
+      * Use img_assist_convert.php to convert img_assist markup to html
+      * This will MOST LIKELY be done in migrate module instead.
+  * Organic Groups (raids)
+1. Comment migration
+1. Menu migration
