@@ -27,11 +27,11 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. Taxonomy term migration - DONE
 1. Node migration
     - Blogs - DONE
-    - Pages
-    - Stories
+    - Pages - DONE, merged to Article
+    - Stories - DONE, merged to Article
     - Guild apps
     - Forum Posts - DONE, a little re-org is necessary (at term level).
-    - Events
+    - Events - DONE, both old types merged into new Event type
     - Book pages - All content comes over BUT Hierarchy is not. [Quickly re-order book hierarchy here.](http://d7.local.downfallguild.org/#overlay=admin/content/book/2854)
     - Images (nodes from Image module)
         - The image_assist
