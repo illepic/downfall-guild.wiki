@@ -29,7 +29,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
     - Blogs - DONE
     - Pages - DONE, merged to Article
     - Stories - DONE, merged to Article
-    - Guild apps
+    - Guild apps - content in features, needs a migration strat
     - Forum Posts - DONE, a little re-org is necessary (at term level).
     - Events - DONE, both old types merged into new Event type
     - Book pages - All content comes over BUT Hierarchy is not. [Quickly re-order book hierarchy here.](http://d7.local.downfallguild.org/#overlay=admin/content/book/2854)
