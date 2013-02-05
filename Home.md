@@ -49,3 +49,11 @@ After trying to do a straight upgrade on the existing site, it was determined we
     - Images
     - Organic groups
 1. Menu migration
+
+## Design inspiration
+
+1. Dribble
+1. FED http://paper.li/neutralthoughts/1353674004
+1. Peacock http://peacock.st/
+1. This fucking insanity: http://std.li/pastel/home.html#home
+1. holy jesus tits https://diy.org/skills/rocketeer
