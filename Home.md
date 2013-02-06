@@ -57,3 +57,4 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. Peacock http://peacock.st/
 1. This fucking insanity: http://std.li/pastel/home.html#home
 1. holy jesus tits https://diy.org/skills/rocketeer
+1. rewrite http://readwrite.com/
