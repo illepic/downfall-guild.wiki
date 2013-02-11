@@ -32,11 +32,12 @@ After trying to do a straight upgrade on the existing site, it was determined we
     - Guild apps - DONE, includes image field mapping
     - Forum Posts - DONE, a little re-org is necessary (at term level).
     - Events - DONE, both old types merged into new Event type
-    - Book pages - All content comes over BUT Hierarchy is not. [Quickly re-order book hierarchy here.](http://d7.local.downfallguild.org/#overlay=admin/content/book/2854)
+    - Book pages - DONE, All content comes over BUT Hierarchy is not. [Quickly re-order book hierarchy here.](http://d7.local.downfallguild.org/#overlay=admin/content/book/2854)
     - Images (nodes from Image module)
         - The image_assist
             - img_assist_convert.php is a good start to convert img_assist markup to html
             - This will MOST LIKELY be done in migrate module instead.
+        - Remove all the Image "gallery grid, preview, thumbnail" file entries
     - Organic Groups (raids)
 1. Comment migration - ALL COMMENTS NEED image_assist solved first (so all Image migrated)
     - Blog
