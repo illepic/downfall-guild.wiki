@@ -29,7 +29,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
     - Blogs - DONE
     - Pages - DONE, merged to Article
     - Stories - DONE, merged to Article
-    - Guild apps - DONE, includes image field mapping
+    - Guild apps - DONE, includes image field mapping (POSSIBLY move to Media module for images once it's working below)
     - Forum Posts - DONE, a little re-org is necessary (at term level).
     - Events - DONE, both old types merged into new Event type
     - Book pages - DONE, All content comes over BUT Hierarchy is not. [Quickly re-order book hierarchy here.](http://d7.local.downfallguild.org/#overlay=admin/content/book/2854)
@@ -53,6 +53,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
 
 ## Design inspiration
 
+1. Paragon does guild sites perfectly: http://www.paragon.fi/media
 1. Dribble
 1. FED http://paper.li/neutralthoughts/1353674004
 1. Peacock http://peacock.st/
