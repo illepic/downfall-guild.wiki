@@ -56,6 +56,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. Paragon does guild sites perfectly: http://www.paragon.fi/media
 1. Manaflask, does Ensidia: http://manaflask.com/en/
 1. Method Guild: http://www.methodwow.com/
+1. Blood Legion guild: http://www.bloodlegion.com/ (check out that "needs" widget)
 1. Dribble
 1. FED http://paper.li/neutralthoughts/1353674004
 1. Peacock http://peacock.st/
