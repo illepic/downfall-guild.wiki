@@ -67,3 +67,4 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. CloudFlare's control panel UI is quite nice.
 
 1. Font combinations: futura/museoslab - http://ifontyou.com/combos/79
+1. Thinkshout's whitespace with semi-contained "sidebar": http://thinkshout.com/blog/2012/01/lev/entity-registrations
