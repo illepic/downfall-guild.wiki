@@ -34,6 +34,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
     - Events - DONE, both old types merged into new Event type
     - Book pages - DONE, All content comes over BUT Hierarchy is not. [Quickly re-order book hierarchy here.](http://d7.local.downfallguild.org/#overlay=admin/content/book/2854)
     - Images (nodes from Image module)
+        - Many images need to be moved over to folder.
         - The image_assist
             - img_assist_convert.php is a good start to convert img_assist markup to html
             - This will MOST LIKELY be done in migrate module instead.
