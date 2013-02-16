@@ -23,6 +23,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. Role migration - DONE
 1. User migration - DONE
 1. File migration - DONE
+    - ensure that the folder "d6files" is symlinked from the original d6 site
 1. User Picture migration - DONE
 1. Taxonomy term migration - DONE
 1. Node migration
