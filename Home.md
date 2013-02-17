@@ -35,7 +35,6 @@ After trying to do a straight upgrade on the existing site, it was determined we
         - Migrate module has a shitty time with line 1234ish (if (!$destids)) ..., comment out to continue
     - Events - DONE, both old types merged into new Event type
     - Book pages - DONE, All content comes over BUT Hierarchy is not, fix query to set.
-        - We're missing book pages not part of parent book and/or unpublished. Fix this.
     - Images (nodes from Image module)
         - setting the d6files symlink is very important
         - The image_assist embeds are now handled with a parent class that filters to media json
