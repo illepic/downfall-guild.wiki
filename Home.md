@@ -32,7 +32,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
     - Stories - DONE, merged to Article
     - Guild apps - DONE, includes image field mapping (POSSIBLY move to Media module for images once it's working below)
     - Forum Posts - DONE, a little re-org is necessary (at term level).
-        - Delete 5797, causes lots of errors.
+        - Migrate module has a shitty time with line 1234ish (if (!$destids)) ..., comment out to continue
     - Events - DONE, both old types merged into new Event type
     - Book pages - DONE, All content comes over BUT Hierarchy is not. [Quickly re-order book hierarchy here.](http://d7.local.downfallguild.org/#overlay=admin/content/book/2854)
     - Images (nodes from Image module)
