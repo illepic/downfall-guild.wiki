@@ -34,14 +34,14 @@ After trying to do a straight upgrade on the existing site, it was determined we
     - Forum Posts - DONE, a little re-org is necessary (at term level).
         - Migrate module has a shitty time with line 1234ish (if (!$destids)) ..., comment out to continue
     - Events - DONE, both old types merged into new Event type
-    - Book pages - DONE, All content comes over BUT Hierarchy is not. [Quickly re-order book hierarchy here.](http://d7.local.downfallguild.org/#overlay=admin/content/book/2854)
+    - Book pages - DONE, All content comes over BUT Hierarchy is not, fix query to set.
+        - We're missing book pages not part of parent book and/or unpublished. Fix this.
     - Images (nodes from Image module)
-        - Many images need to be moved over to folder.
-        - The image_assist
-            - img_assist_convert.php is a good start to convert img_assist markup to html
-            - This will MOST LIKELY be done in migrate module instead.
-        - Remove all the Image "gallery grid, preview, thumbnail" file entries
+        - setting the d6files symlink is very important
+        - The image_assist embeds are now handled with a parent class that filters to media json
+        - Remove all the Image "gallery grid, preview, thumbnail" file entries (after full migration)
     - Organic Groups (raids)
+        - Entity
 1. Comment migration - ALL COMMENTS NEED image_assist solved first (so all Image migrated)
     - Blog
     - Pages
@@ -49,7 +49,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
     - Guild apps
     - Forums posts
     - Events
-    - Book pages
+    - Book pages - A lot of nodes do not exist, fixing above
     - Images
     - Organic groups
 1. Menu migration
