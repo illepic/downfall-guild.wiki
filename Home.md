@@ -24,7 +24,9 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. User migration - DONE
 1. File migration - DONE
     - ensure that the folder "d6files" is symlinked from the original d6 site
+    - may require this patch to Migrate: http://drupal.org/node/1901648
 1. User Picture migration - DONE
+    - may require this patch to Migrate: http://drupal.org/node/1901648
 1. Taxonomy term migration - DONE
 1. Node migration
     - Blogs - DONE
