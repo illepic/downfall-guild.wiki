@@ -62,6 +62,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. Method Guild: http://www.methodwow.com/
 1. Blood Legion guild: http://www.bloodlegion.com/ (check out that "needs" widget)
 1. WoWInsider: notice the way they use the context images for stuff. gives it that "texture"
+1. MacroWoW has good texture and wow-feel: http://macro-wow.com/
 1. Dribble
 1. FED http://paper.li/neutralthoughts/1353674004
 1. Peacock http://peacock.st/
