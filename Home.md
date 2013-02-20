@@ -65,6 +65,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. MacroWoW has good texture and wow-feel: http://macro-wow.com/
 1. Dribble
 1. Our light, textured style: http://thewirecutter.com/
+1. Great usage of fonts. http://blog.shipmentapp.com/articles/all_new_shipment_beta
 1. FED http://paper.li/neutralthoughts/1353674004
 1. Peacock http://peacock.st/
 1. This fucking insanity: http://std.li/pastel/home.html#home
