@@ -72,6 +72,8 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. holy jesus tits https://diy.org/skills/rocketeer
 1. rewrite http://readwrite.com/
 1. CloudFlare's control panel UI is quite nice.
+1. Black Pixel: http://blackpixel.com
+1. Kaleidoscope app: http://kaleidoscopeapp.com
 
 1. Font combinations: futura/museoslab - http://ifontyou.com/combos/79
 1. Thinkshout's whitespace with semi-contained "sidebar": http://thinkshout.com/blog/2012/01/lev/entity-registrations
