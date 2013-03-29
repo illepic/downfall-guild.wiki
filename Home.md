@@ -79,3 +79,4 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. A really good font, and really good design elements. http://designmodo.com/flat-free/
 1. Great typography, good white layout: http://lhmdesign.com/neptune/
 1. A site that could be defined as "perfect" http://forecast.io
+1. If we want to go the "hexagon" route: http://blog.ansacopeland.com/chatter/2013/3/25/hover-friendly-hexagons
