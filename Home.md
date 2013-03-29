@@ -80,3 +80,4 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. Great typography, good white layout: http://lhmdesign.com/neptune/
 1. A site that could be defined as "perfect" http://forecast.io
 1. If we want to go the "hexagon" route: http://blog.ansacopeland.com/chatter/2013/3/25/hover-friendly-hexagons
+1. I really like the way this header behaves (as well as the whitespace): http://singlebrook.com/blog/creating-custom-beans-in-drupal-part-1
