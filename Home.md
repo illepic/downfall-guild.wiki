@@ -42,6 +42,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
         - The image_assist embeds are now handled with a parent class that filters to media json
         - Remove all the Image "gallery grid, preview, thumbnail" file entries (after full migration)
     - Organic Groups (raids)
+        - THIS REQUIRES UPGRADING OG IN D6 TO THE LATEST VERSION
         - Entity
 1. Comment migration - ALL COMMENTS NEED image_assist solved first (so all Image migrated)
     - Blog
