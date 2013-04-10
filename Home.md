@@ -43,7 +43,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
         - Remove all the Image "gallery grid, preview, thumbnail" file entries (after full migration)
     - Organic Groups (raids)
         - THIS REQUIRES UPGRADING OG IN D6 TO THE LATEST VERSION
-        - Entity
+        - More importantly, the og_migrate included with organic groups is for a flat d6 upgrade to d7 (an overwrite). Not a full migration like we're doing. Need to actually do a migration of the entity types.
 1. Comment migration - ALL COMMENTS NEED image_assist solved first (so all Image migrated)
     - Blog
     - Pages
