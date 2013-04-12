@@ -43,7 +43,9 @@ After trying to do a straight upgrade on the existing site, it was determined we
         - Remove all the Image "gallery grid, preview, thumbnail" file entries (after full migration)
     - Organic Groups (raids)
         - THIS REQUIRES UPGRADING OG IN D6 TO THE LATEST VERSION
-        - More importantly, the og_migrate included with organic groups is for a flat d6 upgrade to d7 (an overwrite). Not a full migration like we're doing. Need to actually do a migration of the entity types.
+        - We have to copy the og d6 tables to the DRUPAL 7 database, possibly, og_migrate_api() in og.module.
+        - D6 tables it's looking for: demo_d6 > d6_og, demo_og_ui > d6_og_ui, demo_og_ancestry > d6_og_ancestry
+        - Basically, OG migrate is looking for tables IN our database, it's not connecting to external database. Might be able to get around this with more experiments.
 1. Comment migration - ALL COMMENTS NEED image_assist solved first (so all Image migrated)
     - Blog
     - Pages
