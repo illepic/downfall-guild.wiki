@@ -87,3 +87,4 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. I really like the way this header behaves (as well as the whitespace): http://singlebrook.com/blog/creating-custom-beans-in-drupal-part-1
 1. http://www.webdesignerdepot.com/ - a lot of content, whitespace, light color but with great design.
 1. GRADIENTZ!! http://css3ps.com/
+1. Downfall history timeline: http://tympanus.net/codrops/2013/05/02/vertical-timeline/
