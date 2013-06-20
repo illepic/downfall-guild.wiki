@@ -91,3 +91,4 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. Flat UI: http://designmodo.github.io/Flat-UI/, PRO: http://designmodo.com/flat/
 1. Mashable has the perfect layout: http://mashable.com/2013/05/31/bill-nye-qa/?cid=Mash-Product-RSS-Pheedo-All-Partial
 1. More really good layout/design from ink: http://ink.sapo.pt/
+1. Great flat, content-focused layout: http://listverse.com/2013/01/03/10-deadliest-world-events-in-human-history/
