@@ -93,3 +93,4 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. More really good layout/design from ink: http://ink.sapo.pt/
 1. Great flat, content-focused layout: http://listverse.com/2013/01/03/10-deadliest-world-events-in-human-history/
 1. Font we should totally use: http://www.fontsquirrel.com/fonts/source-sans-pro
+1. I really like the Lato font used body text here: http://thomashunter.name/blog/the-javascript-event-loop-presentation/
