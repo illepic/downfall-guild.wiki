@@ -42,6 +42,7 @@ After trying to do a straight upgrade on the existing site, it was determined we
         - The image_assist embeds are now handled with a parent class that filters to media json
         - Remove all the Image "gallery grid, preview, thumbnail" file entries (after full migration)
     - Organic Groups (raids)
+        - UPDATE 10/9/2013: Just make a migration that runs a query, creates nodes, assigns users/content. Should probably run first.
         - THIS REQUIRES UPGRADING OG IN D6 TO THE LATEST VERSION
         - We have to copy the og d6 tables to the DRUPAL 7 database, possibly, og_migrate_api() in og.module.
         - D6 tables it's looking for: demo_d6 > d6_og, demo_og_ui > d6_og_ui, demo_og_ancestry > d6_og_ancestry
