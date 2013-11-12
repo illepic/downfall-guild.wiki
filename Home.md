@@ -60,6 +60,14 @@ After trying to do a straight upgrade on the existing site, it was determined we
     - Organic groups
 1. Menu migration
 
+## Desired Features
+
+1. Rotating Kill Posts on the front page (so no raid feels "topped")
+1. Better way to show new posts and latest topics on the front page
+1. Showing who in guild streams and who is online
+1. Notification for officers when there's a new app
+
+
 ## Design inspiration
 
 1. Paragon does guild sites perfectly: http://www.paragon.fi/media
