@@ -67,9 +67,9 @@ After trying to do a straight upgrade on the existing site, it was determined we
 1. Showing who in guild streams and who is online
 1. Notification for officers when there's a new app
 
-
 ## Design inspiration
 
+1. Huge list: http://bashooka.com/inspiration/flat-web-ui-design/
 1. Paragon does guild sites perfectly: http://www.paragon.fi/media
 1. Manaflask, does Ensidia: http://manaflask.com/en/
 1. Method Guild: http://www.methodwow.com/
