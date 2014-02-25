@@ -1,4 +1,3 @@
-
 ## Desired Features
 
 1. Rotating Kill Posts on the front page (so no raid feels "topped")
