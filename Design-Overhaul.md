@@ -29,7 +29,7 @@
 1. Thinkshout's whitespace with semi-contained "sidebar": http://thinkshout.com/blog/2012/01/lev/entity-registrations
 1. A really good font, and really good design elements. http://designmodo.com/flat-free/
 1. Great typography, good white layout: http://lhmdesign.com/neptune/
-1. A site that could be defined as "perfect" http://forecast.io
+1. ForecastIO, minimal: http://forecast.io
 1. If we want to go the "hexagon" route: http://blog.ansacopeland.com/chatter/2013/3/25/hover-friendly-hexagons
 1. I really like the way this header behaves (as well as the whitespace): http://singlebrook.com/blog/creating-custom-beans-in-drupal-part-1
 1. http://www.webdesignerdepot.com/ - a lot of content, whitespace, light color but with great design.
