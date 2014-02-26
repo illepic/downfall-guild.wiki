@@ -20,6 +20,12 @@ After trying to do a straight upgrade on the existing site, it was determined we
 ## Important links
 * [Commonly implemented migration methods: prepareRow(), prepare(), complete(), createStub();](http://drupal.org/node/1132582)
 
+## Repository Explanation
+
+First off, we're using subtrees for Drupal 7, PatternLab and the original Drupal 6 existing site. [See this article for how to use subtrees](https://blogs.atlassian.com/2013/05/alternatives-to-git-submodule-git-subtree/).
+
+Folder structure
+
 ## Migration Outline
 
 [See the list here for D2D migrations (bottom).](http://drupal.org/node/1813498)
