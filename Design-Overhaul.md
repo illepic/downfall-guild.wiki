@@ -43,3 +43,6 @@
 1. I really like the Lato font used body text here: http://thomashunter.name/blog/the-javascript-event-loop-presentation/
 1. clearinghouse of great design: http://www.dtelepathy.com/blog/inspiration/40-innovative-ui-concepts-dribbble
 1. http://getfireshell.com/
+1. http://zurb.com/responsive/site/91-stormsiegeentertainment?framework_id=&name_or_style=&style_id=
+1. http://zurb.com/responsive/site/129-redbullxfighters?framework_id=&name_or_style=&style_id=
+1. http://zurb.com/responsive/site/155-worldwildlife?framework_id=&name_or_style=&style_id=
