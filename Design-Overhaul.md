@@ -1,4 +1,4 @@
-# Design inspiration
+We're looking for something light, clean, and responsive. This site *will* use Foundation 5 as a base, so that should inform the process.
 
 1. Huge list: http://bashooka.com/inspiration/flat-web-ui-design/
 1. Paragon does guild sites perfectly: http://www.paragon.fi/media
