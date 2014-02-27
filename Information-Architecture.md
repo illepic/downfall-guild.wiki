@@ -22,6 +22,7 @@ This page in the wiki will be dedicated to identifying and describing features o
 * [Blogs](Blogs)
 * [Private Messaging](Private Messaging)
 * [Guild Apps](Guild Apps)
+* [Hover Loot](Hover Loot)
 
 ## Features being removed
 
@@ -37,3 +38,4 @@ This page in the wiki will be dedicated to identifying and describing features o
 * [Notifications](Notifications)
 * [About Us](About Us)
  * Content types: Page
+* [Markdown Editor](Markdown Editor) - see GitHub's editor
