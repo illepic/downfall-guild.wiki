@@ -1,29 +1,32 @@
 This page in the wiki will be dedicated to identifying and describing features of the new Downfall site, and how they line up with the old.
 
-## Existing Features
+## Features Carrying over
 
 * [Front Page](Front-Page)
-** Content types: News
+ * Content types: News
 * [Forums](Forums)
-** Content types: Forum post
+ * Content types: Forum post
 * [Contribute](Contribute) - Going away
 * [Calendar](Calendar)
-** Content Types: event
+  ** Content Types: event
 * [Gallery](Gallery) - Changing to Media
-** Content types: Gallery, Image, Video
+ * Content types: Gallery, Image, Video
 * [Handbook](Handbook) - Changing significantly
-** Content types: Handbook post
+ * Content types: Handbook post
 * [Chat](Chat)
-** Content types: Page (just embedded js)
+ * Content types: Page (just embedded js)
 * [Raid Hub](Raid Hub)
-** Content types: Raid Group
+ * Content types: Raid Group
 * [Raid Page](Raid Page)
-** Content types: Raid Group
-* [EPGP](EPGP)
+ * Content types: Raid Group
 * [Tracker](Tracker)
 * [Blogs](Blogs)
 * [Private Messaging](Private Messaging)
 * [Guild Apps](Guild Apps)
+
+## Features being removed
+
+* [EPGP](EPGP)
 
 ## New Features
 
