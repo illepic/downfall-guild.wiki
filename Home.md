@@ -2,7 +2,7 @@ Table of Contents
 
 1. [Intro](Home)
 1. [Design Overhaul](Design-Overhaul)
-1. [Page Descriptions] (Page Descriptions)
+1. [Information Architecture] (Information Architecture)
 
 Downfallguild.org is moving from Drupal 6 to Drupal 7! This project will help manage that.
 
