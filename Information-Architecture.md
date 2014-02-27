@@ -7,7 +7,7 @@ This page in the wiki will be dedicated to identifying and describing features o
 * [Forums](Forums)
  * Content types: Forum post
 * [Events](Events)
-  ** Content Types: event
+ * Content Types: event
 * [Gallery](Gallery) - Changing to Media
  * Content types: Gallery, Image, Video
 * [Handbook](Handbook) - Changing significantly
