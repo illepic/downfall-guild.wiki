@@ -1,5 +1,12 @@
 This page in the wiki will be dedicated to identifying and describing features of the new Downfall site, and how they line up with the old.
 
+* Front Page
+* Forums
+* Contribute
+* Calendar
+* Gallery
+* Handbook
+
 ## Front Page
 
 The community hub providing the most recent comments to forum discussions, the most recent "kill postings" with pictures and video, upcoming raid events so people can sign up for the raid they're going to attend and also keep track of when they are and also a "Shoutbox" where members can post short links, thoughts, and announcements.
