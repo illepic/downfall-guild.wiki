@@ -1,0 +1,1 @@
+Raids are groups of 10-25 people who play together on a set schedule. This is where each raid can post their name, mission statements, goals, and member lists.
