@@ -6,7 +6,6 @@ This page in the wiki will be dedicated to identifying and describing features o
  * Content types: News
 * [Forums](Forums)
  * Content types: Forum post
-* [Contribute](Contribute) - Going away
 * [Calendar](Calendar)
   ** Content Types: event
 * [Gallery](Gallery) - Changing to Media
@@ -27,6 +26,7 @@ This page in the wiki will be dedicated to identifying and describing features o
 ## Features being removed
 
 * [EPGP](EPGP)
+* [Contribute](Contribute)
 
 ## New Features
 
