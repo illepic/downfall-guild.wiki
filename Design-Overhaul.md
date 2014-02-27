@@ -1,11 +1,4 @@
-## Desired Features
-
-1. Rotating Kill Posts on the front page (so no raid feels "topped")
-1. Better way to show new posts and latest topics on the front page
-1. Showing who in guild streams and who is online
-1. Notification for officers when there's a new app
-
-## Design inspiration
+# Design inspiration
 
 1. Huge list: http://bashooka.com/inspiration/flat-web-ui-design/
 1. Paragon does guild sites perfectly: http://www.paragon.fi/media
