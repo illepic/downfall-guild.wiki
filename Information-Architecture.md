@@ -35,6 +35,7 @@ This page in the wiki will be dedicated to identifying and describing features o
 * [Characters](Characters)
 * [Guides](Guides)
 * [Media](Media)
+ * Content types: Gallery, Image, Video
 * [Expansion Context](Expansion Context)
 * [Notifications](Notifications)
 * [About Us](About Us)
