@@ -1,0 +1,1 @@
+ A "book" in which everything from guild rules, to strategies for fights are written.
