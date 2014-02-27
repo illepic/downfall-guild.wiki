@@ -7,6 +7,7 @@ This page in the wiki will be dedicated to identifying and describing features o
 * [Gallery](Gallery)
 * [Handbook](Handbook)
 
+
 1. Calendar - Where in game events, and out of game events are posted
 1. Gallery - Images shown broken down into categories
 1. Handbook - A "book" in which everything from guild rules, to strategies for fights are written.
