@@ -40,3 +40,5 @@ This page in the wiki will be dedicated to identifying and describing features o
 * [About Us](About Us)
  * Content types: Page
 * [Markdown Editor](Markdown Editor) - see GitHub's editor
+* [Guild Roster](Guild Roster)
+* [Progression Tracker](Progression Tracker)
