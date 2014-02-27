@@ -6,7 +6,7 @@ This page in the wiki will be dedicated to identifying and describing features o
  * Content types: News
 * [Forums](Forums)
  * Content types: Forum post
-* [Calendar](Calendar)
+* [Events](Events)
   ** Content Types: event
 * [Gallery](Gallery) - Changing to Media
  * Content types: Gallery, Image, Video
