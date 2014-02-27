@@ -23,6 +23,7 @@ This page in the wiki will be dedicated to identifying and describing features o
 * [Private Messaging](Private Messaging)
 * [Guild Apps](Guild Apps)
 * [Hover Loot](Hover Loot)
+* [Search](Search)
 
 ## Features being removed
 
