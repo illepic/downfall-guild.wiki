@@ -1,8 +1,35 @@
-This page in the wiki will be dedicated to identifying and describing the main pages on current Downfallguild.org
+This page in the wiki will be dedicated to identifying and describing features of the new Downfall site, and how they line up with the old.
 
-1. Front Page - The community hub providing the most recent comments to forum discussions, the most recent "kill postings" with pictures and video, upcoming raid events so people can sign up for the raid they're going to attend and also keep track of when they are and also a "Shoutbox" where members can post short links, thoughts, and announcements.
-1. Forums - A list of all categories of the forums we have. Broken down by either who can see them, or what game they're pertaining to.
-1. Contribute - Where members can add content of almost every type to the site
+## Front Page
+
+The community hub providing the most recent comments to forum discussions, the most recent "kill postings" with pictures and video, upcoming raid events so people can sign up for the raid they're going to attend and also keep track of when they are and also a "Shoutbox" where members can post short links, thoughts, and announcements.
+
+Exists on old site? Yes
+
+### Major changes from old to new site
+
+(stuff here about major functionality differences)
+
+## Forums
+
+A list of all categories of the forums we have. Broken down by either who can see them, or what game they're pertaining to.
+
+Exists on old site? Yes
+
+### Major changes from old to new site
+
+(stuff here about major functionality differences)
+
+## Contribute
+
+Where members can add content of almost every type to the site
+
+Exists on old site? Yes
+
+### Major changes from old to new site
+
+This will get a big overhaul: Instead of a "contribute" landing page, users will now launch different actions based on the context of the page they're on. So, viewing a forum page, they'll get a button for "add new forum post", looking at an image and they'll see a "upload new image" button, etc.
+
 1. Calendar - Where in game events, and out of game events are posted
 1. Gallery - Images shown broken down into categories
 1. Handbook - A "book" in which everything from guild rules, to strategies for fights are written.
