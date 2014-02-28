@@ -1,0 +1,1 @@
+Notes: All images are responsive, using: https://github.com/jansepar/picturefill
