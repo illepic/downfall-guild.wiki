@@ -1,4 +1,4 @@
-Items, spells, abilities, and other things from World Of Warcraft can be linked in such a way that a preview pops up from http://www.wowhead.com
+Items, spells, abilities, and other things from World Of Warcraft can be linked in such a way that a preview pops up from http://www.wowhead.com on mouseover
 
 Exists on old site? Yes
 
