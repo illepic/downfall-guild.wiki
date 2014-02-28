@@ -2,10 +2,10 @@ We're looking for something light, clean, and responsive. This site *will* use F
 
 # Inspiration
 
+1. Paragon does guild sites perfectly (icons, tiers, media): http://www.paragon.fi/media
 1. Zurb pretty much nails dense content: http://foundation.zurb.com/docs/index.html
 1. For more texture, wowwiki does incredibly well: http://www.wowwiki.com/Expansion
 1. Huge list: http://bashooka.com/inspiration/flat-web-ui-design/
-1. Paragon does guild sites perfectly: http://www.paragon.fi/media
 1. Manaflask, does Ensidia: http://manaflask.com/en/
 1. Method Guild: http://www.methodwow.com/
 1. Blood Legion guild: http://www.bloodlegion.com/ (check out that "needs" widget)
