@@ -6,4 +6,10 @@ Exists on old site? Yes
 
 ## Major changes from old to new site
 
-(stuff here about major functionality differences)
+The front page will vary significantly in a number of ways.
+
+* MUCH shorter
+* Better use of horizontal space
+
+### Ideas
+![Front page doodle](https://dl.dropboxusercontent.com/u/115284/df/wiki-images/home-page-doodle.jpg)
