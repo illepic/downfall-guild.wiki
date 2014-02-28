@@ -41,3 +41,6 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. http://zurb.com/responsive/site/91-stormsiegeentertainment?framework_id=&name_or_style=&style_id=
 1. http://zurb.com/responsive/site/129-redbullxfighters?framework_id=&name_or_style=&style_id=
 1. http://zurb.com/responsive/site/155-worldwildlife?framework_id=&name_or_style=&style_id=
+
+# Resources
+1. [Full list of WoW icons](http://www.wowwiki.com/WoWWiki:WoW_Icons/Icon_List/Images). Would like to see these used *heavily* throughout the site, taxonomy, fields, etc
