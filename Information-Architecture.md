@@ -24,6 +24,7 @@ This page in the wiki will be dedicated to identifying and describing features o
 * [Guild Apps](Guild Apps)
 * [Hover Loot](Hover Loot)
 * [Search](Search)
+* [Shoutbox](Shoutbox)
 
 ## Features being removed
 
