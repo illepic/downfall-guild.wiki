@@ -6,7 +6,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 
 ## Best WoW Guild Sites
 
-1. Paragon does guild sites perfectly (icons, tiers, media): http://www.paragon.fi/media
+1. [  ! ] Paragon does guild sites perfectly (icons, tiers, media): http://www.paragon.fi/media
 1. Manaflask, does Ensidia: http://manaflask.com/en/
 1. Method Guild: http://www.methodwow.com/
 1. Blood Legion guild: http://www.bloodlegion.com/ (check out that "needs" widget)
