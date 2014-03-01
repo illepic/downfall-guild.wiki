@@ -19,7 +19,7 @@ This repository uses git subtrees to pull in a number of different projects into
 
 ## Getting started
 
-1. cd to redesign/patternlab/foundation and run: `npm install && bower install`
+1. cd to **redesign/patternlab/source/foundation** and run: `npm install && bower install`
 
 ## Folder structure
 
