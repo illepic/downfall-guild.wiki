@@ -1,4 +1,4 @@
-We're looking for something light, clean, and responsive. This site *will* use Foundation 5 as a base, so that should inform the process.
+We're looking for something light, clean, and responsive. This site *will* use Foundation 5 as a base, so that should inform the process. [!] denotes the top picks/finalists in each section.
 
 # Inspiration
 
