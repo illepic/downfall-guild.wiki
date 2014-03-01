@@ -51,8 +51,9 @@ We're looking for something light, clean, and responsive. This site *will* use F
 # Fonts
 
 1. OpenSans
-2. Museo Slab
-3. 1. Font combinations: futura/museoslab - http://ifontyou.com/combos/79
+1. Museo Slab
+1. League Gothic + Proxima Nova: http://ifontyou.com/combos/40
+1. Font combinations: futura/museoslab - http://ifontyou.com/combos/79
 
 # Resources
 1. [Full list of WoW icons](http://www.wowwiki.com/WoWWiki:WoW_Icons/Icon_List/Images). Would like to see these used *heavily* throughout the site, taxonomy, fields, etc
