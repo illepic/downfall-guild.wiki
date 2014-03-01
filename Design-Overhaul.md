@@ -8,6 +8,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. For more texture, wowwiki does incredibly well: http://www.wowwiki.com/Expansion
 1. Forefather's group for responsive and texture: http://forefathersgroup.com/
 1. Dribble.com
+1. 45Royale, not as good after the redesign, but still clean: http://45royale.com/
 1. Huge list: http://bashooka.com/inspiration/flat-web-ui-design/
 1. Manaflask, does Ensidia: http://manaflask.com/en/
 1. Method Guild: http://www.methodwow.com/
