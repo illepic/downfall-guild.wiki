@@ -15,7 +15,11 @@ It’s time to make downfallguild.org realize a lot more of it’s potential. We
 
 # Repository Explanation
 
-This repository uses git subtrees to pull in a number of different projects into their own folders. As such, committing, pulling, and pushing is a little different.
+This repository uses git subtrees to pull in a number of different projects into their own folders. As such, committing, pulling, and pushing is a little different. You'll need to have node.js, grunt, bower, php, sass, and compass installed. Wow.
+
+## Getting started
+
+1. cd to redesign/patternlab/foundation and run: npm install && bower install
 
 ## Folder structure
 
