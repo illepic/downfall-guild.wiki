@@ -1,4 +1,4 @@
-We're looking for something light, clean, and responsive. This site *will* use Foundation 5 as a base, so that should inform the process.
+We're looking for something light, clean, and responsive. This site *will* use Foundation 5 as a base, so that should inform the process. I am trying to avoid designs where the *illustration* is the main form of beauty ([for instance](http://blackpixel.com/apps.html)), since it's a community site and we won't have a lot of day-to-day design.
 
 [ ! ] denotes the top picks/finalists in each section.
 
@@ -13,26 +13,24 @@ We're looking for something light, clean, and responsive. This site *will* use F
 
 ## WoW Specific
 
-1. For more texture, wowwiki does incredibly well: http://www.wowwiki.com/Expansion
-1. WoWInsider: notice the way they use the context images for stuff. gives it that "texture"
+1. [ 1 ] For more texture, wowwiki does incredibly well: http://www.wowwiki.com/WoWWiki:WoW_Icons/Icon_List/Images, http://www.wowwiki.com/Expansion
+1. WoWInsider: notice the way they use the context images for stuff. gives it that "texture". http://wow.joystiq.com/
 1. MacroWoW has good texture and wow-feel: http://macro-wow.com/
 
 ## Overall Design
 
-1. DIY has perfect whitespace and illustration:  https://diy.org/skills/rocketeer
-1. Zurb pretty much nails dense content: http://foundation.zurb.com/docs/index.html
+1. [ 1 ] DIY has perfect whitespace and illustration:  https://diy.org/skills/rocketeer
+1. [ 1 ] Zurb pretty much nails dense content: http://foundation.zurb.com/docs/index.html
+1. [ 1 ] Dribble: Dribble has to show a lot of content, plus it uses the "light on top of texture" that I love: http://dribbble.com/teams
+1. [ 1 ] ReadWrite: huge amounts of content, whitespace. http://readwrite.com/
 1. Forefather's group for responsive and texture: http://forefathersgroup.com/
-1. Dribble.com
 1. 45Royale, not as good after the redesign, but still clean: http://45royale.com/
 1. Huge list: http://bashooka.com/inspiration/flat-web-ui-design/
-1. FED http://paper.li/neutralthoughts/1353674004
-1. Peacock http://peacock.st/
+1. paper.li, handles typography and whitespace well: http://paper.li/neutralthoughts/1353674004
+1. Peacock, light design: http://peacock.st/
 1. This fucking insanity: http://std.li/pastel/home.html#home
-1. rewrite http://readwrite.com/
-1. CloudFlare's control panel UI is quite nice.
 1. Black Pixel: http://blackpixel.com
 1. Kaleidoscope app: http://kaleidoscopeapp.com
-1. Font combinations: futura/museoslab - http://ifontyou.com/combos/79
 1. Thinkshout's whitespace with semi-contained "sidebar": http://thinkshout.com/blog/2012/01/lev/entity-registrations
 1. A really good font, and really good design elements. http://designmodo.com/flat-free/
 1. Great typography, good white layout: http://lhmdesign.com/neptune/
@@ -49,6 +47,12 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. I really like the Lato font used body text here: http://thomashunter.name/blog/the-javascript-event-loop-presentation/
 1. clearinghouse of great design: http://www.dtelepathy.com/blog/inspiration/40-innovative-ui-concepts-dribbble
 1. http://getfireshell.com/
+
+# Fonts
+
+1. OpenSans
+2. Museo Slab
+3. 1. Font combinations: futura/museoslab - http://ifontyou.com/combos/79
 
 # Resources
 1. [Full list of WoW icons](http://www.wowwiki.com/WoWWiki:WoW_Icons/Icon_List/Images). Would like to see these used *heavily* throughout the site, taxonomy, fields, etc
