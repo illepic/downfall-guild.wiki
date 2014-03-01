@@ -23,6 +23,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. [ 1 ] Zurb pretty much nails dense content: http://foundation.zurb.com/docs/index.html
 1. [ 1 ] Dribble: Dribble has to show a lot of content, plus it uses the "light on top of texture" that I love: http://dribbble.com/teams
 1. [ 1 ] ReadWrite: huge amounts of content, whitespace. http://readwrite.com/
+1. Fireshell, light, content, love that header style: http://getfireshell.com/
 1. Forefather's group for responsive and texture: http://forefathersgroup.com/
 1. 45Royale, not as good after the redesign, but still clean: http://45royale.com/
 1. Huge list: http://bashooka.com/inspiration/flat-web-ui-design/
@@ -37,7 +38,6 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. If we want to go the "hexagon" route: http://blog.ansacopeland.com/chatter/2013/3/25/hover-friendly-hexagons
 1. I really like the way this header behaves (as well as the whitespace): http://singlebrook.com/blog/creating-custom-beans-in-drupal-part-1
 1. http://www.webdesignerdepot.com/ - a lot of content, whitespace, light color but with great design.
-1. GRADIENTZ!! http://css3ps.com/
 1. Downfall history timeline: http://tympanus.net/codrops/2013/05/02/vertical-timeline/
 1. Flat UI: http://designmodo.github.io/Flat-UI/, PRO: http://designmodo.com/flat/
 1. Mashable has the perfect layout: http://mashable.com/2013/05/31/bill-nye-qa/?cid=Mash-Product-RSS-Pheedo-All-Partial
@@ -46,7 +46,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. Font we should totally use: http://www.fontsquirrel.com/fonts/source-sans-pro
 1. I really like the Lato font used body text here: http://thomashunter.name/blog/the-javascript-event-loop-presentation/
 1. clearinghouse of great design: http://www.dtelepathy.com/blog/inspiration/40-innovative-ui-concepts-dribbble
-1. http://getfireshell.com/
+
 
 # Fonts
 
@@ -57,3 +57,4 @@ We're looking for something light, clean, and responsive. This site *will* use F
 # Resources
 1. [Full list of WoW icons](http://www.wowwiki.com/WoWWiki:WoW_Icons/Icon_List/Images). Would like to see these used *heavily* throughout the site, taxonomy, fields, etc
 1. As part of the "expansion" feature (essentially time-based taxonomy), we'll need to use the expansion logos (also using context here): http://www.wowwiki.com/Expansion
+1. GRADIENTZ!! http://css3ps.com/
