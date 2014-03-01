@@ -34,11 +34,9 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. Kaleidoscope app: http://kaleidoscopeapp.com
 1. Thinkshout's whitespace with semi-contained "sidebar": http://thinkshout.com/blog/2012/01/lev/entity-registrations
 1. A really good font, and really good design elements. http://designmodo.com/flat-free/
-1. Great typography, good white layout: http://lhmdesign.com/neptune/
 1. If we want to go the "hexagon" route: http://blog.ansacopeland.com/chatter/2013/3/25/hover-friendly-hexagons
 1. I really like the way this header behaves (as well as the whitespace): http://singlebrook.com/blog/creating-custom-beans-in-drupal-part-1
 1. http://www.webdesignerdepot.com/ - a lot of content, whitespace, light color but with great design.
-1. Downfall history timeline: http://tympanus.net/codrops/2013/05/02/vertical-timeline/
 1. Flat UI: http://designmodo.github.io/Flat-UI/, PRO: http://designmodo.com/flat/
 1. Mashable has the perfect layout: http://mashable.com/2013/05/31/bill-nye-qa/?cid=Mash-Product-RSS-Pheedo-All-Partial
 1. More really good layout/design from ink: http://ink.sapo.pt/
@@ -59,3 +57,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. [Full list of WoW icons](http://www.wowwiki.com/WoWWiki:WoW_Icons/Icon_List/Images). Would like to see these used *heavily* throughout the site, taxonomy, fields, etc
 1. As part of the "expansion" feature (essentially time-based taxonomy), we'll need to use the expansion logos (also using context here): http://www.wowwiki.com/Expansion
 1. GRADIENTZ!! http://css3ps.com/
+
+# Specific features
+
+1. Downfall history timeline: http://tympanus.net/codrops/2013/05/02/vertical-timeline/
