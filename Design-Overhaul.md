@@ -2,21 +2,27 @@ We're looking for something light, clean, and responsive. This site *will* use F
 
 # Inspiration
 
+## Best WoW Guild Sites
+
 1. Paragon does guild sites perfectly (icons, tiers, media): http://www.paragon.fi/media
-1. Zurb pretty much nails dense content: http://foundation.zurb.com/docs/index.html
-1. DIY has perfect whitespace and illustration:  https://diy.org/skills/rocketeer
+1. Manaflask, does Ensidia: http://manaflask.com/en/
+1. Method Guild: http://www.methodwow.com/
+1. Blood Legion guild: http://www.bloodlegion.com/ (check out that "needs" widget)
+
+## WoW Specific
+
 1. For more texture, wowwiki does incredibly well: http://www.wowwiki.com/Expansion
+1. WoWInsider: notice the way they use the context images for stuff. gives it that "texture"
+1. MacroWoW has good texture and wow-feel: http://macro-wow.com/
+
+## Overall Design
+
+1. DIY has perfect whitespace and illustration:  https://diy.org/skills/rocketeer
+1. Zurb pretty much nails dense content: http://foundation.zurb.com/docs/index.html
 1. Forefather's group for responsive and texture: http://forefathersgroup.com/
 1. Dribble.com
 1. 45Royale, not as good after the redesign, but still clean: http://45royale.com/
 1. Huge list: http://bashooka.com/inspiration/flat-web-ui-design/
-1. Manaflask, does Ensidia: http://manaflask.com/en/
-1. Method Guild: http://www.methodwow.com/
-1. Blood Legion guild: http://www.bloodlegion.com/ (check out that "needs" widget)
-1. WoWInsider: notice the way they use the context images for stuff. gives it that "texture"
-1. MacroWoW has good texture and wow-feel: http://macro-wow.com/
-1. Our light, textured style: http://thewirecutter.com/
-1. Great usage of fonts. http://blog.shipmentapp.com/
 1. FED http://paper.li/neutralthoughts/1353674004
 1. Peacock http://peacock.st/
 1. This fucking insanity: http://std.li/pastel/home.html#home
