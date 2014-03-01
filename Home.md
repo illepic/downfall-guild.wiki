@@ -24,4 +24,5 @@ This repository uses git subtrees to pull in a number of different projects into
 ## Folder structure
 
 * Redesign
-  * patternlab - Holds our patternlab 
+  * patternlab - Holds our patternlab files
+    * foundation - a git subtree within pattern lab that holds all our foundation files
