@@ -5,6 +5,10 @@
 1. [Information Architecture] (Information Architecture)
 1. [Technical Migration](Technical Migration)
 
+# Get lisa
+
+* guild tabard
+
 # Wat do
 
 Downfallguild.org is moving from Drupal 6 to Drupal 7! This project will help manage that.
