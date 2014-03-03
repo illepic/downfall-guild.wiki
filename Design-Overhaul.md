@@ -48,6 +48,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 
 # Fonts
 
+1. Raleway + Lato: http://haptime.in/
 1. OpenSans
 1. Museo Slab
 1. League Gothic + Proxima Nova: http://ifontyou.com/combos/40
