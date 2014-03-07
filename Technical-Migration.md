@@ -5,9 +5,9 @@ After trying to do a straight upgrade on the existing site, it was determined we
 * The custom features module is migratedf_features
 
 ## Useful commands
-* Use rsync (from within local/htdocs/downfal/d6) to PULL FROM REMOTE: `rsync -zvr illepic@direct.illepic.com:webapps/downfall_drupal/ ./`
+* Use rsync (from within local/htdocs/downfal/d6) to PULL FROM REMOTE: `rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/ ./`
 * Zip all and hidden files from downfall dir to temp proj folder on server (after ssh in): `tar cvzf ~/projects/df-up/df_files.tar.gz ~/webapps/downfall_drupal/`
-* db dump: `mysqldump -u (dbusername) -p (db name) > df.sql`
+* db dump: `mysqldump -u illepic_downfall -p illepic_downfall | gzip > df.sql.gz`
 
 ## Important links
 * [Commonly implemented migration methods: prepareRow(), prepare(), complete(), createStub();](http://drupal.org/node/1132582)
