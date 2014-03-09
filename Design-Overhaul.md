@@ -55,6 +55,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. Font combinations: futura/museoslab - http://ifontyou.com/combos/79
 
 # Resources
+1. [Iconic icons](https://useiconic.com/tour/): Chris has a full, paid subscription to this, use them!
 1. [Full list of WoW icons](http://www.wowwiki.com/WoWWiki:WoW_Icons/Icon_List/Images). Would like to see these used *heavily* throughout the site, taxonomy, fields, etc
 1. As part of the "expansion" feature (essentially time-based taxonomy), we'll need to use the expansion logos (also using context here): http://www.wowwiki.com/Expansion
 1. GRADIENTZ!! http://css3ps.com/
