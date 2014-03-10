@@ -16,7 +16,14 @@ After trying to do a straight upgrade on the existing site, it was determined we
 
 First off, we're using subtrees for Drupal 7, PatternLab and the original Drupal 6 existing site. [See this article for how to use subtrees](https://blogs.atlassian.com/2013/05/alternatives-to-git-submodule-git-subtree/).
 
-Folder structure
+Folder structure:
+
+* drupal - holds the d6 and d7 sites.
+* redesign - patternlab work
+
+## Databases
+
+The drupal 6 db is everything: this is gold, save a backup regularly. We are pulling into a "blank" d7 site for migration testing.
 
 ## Migration Outline
 
