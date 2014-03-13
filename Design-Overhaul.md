@@ -45,7 +45,6 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. I really like the Lato font used body text here: http://thomashunter.name/blog/the-javascript-event-loop-presentation/
 1. clearinghouse of great design: http://www.dtelepathy.com/blog/inspiration/40-innovative-ui-concepts-dribbble
 
-
 # Fonts
 
 1. Raleway + Lato: http://haptime.in/
@@ -55,6 +54,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. Font combinations: futura/museoslab - http://ifontyou.com/combos/79
 
 # Resources
+1. Guild tabard: [Back](https://github.com/illepic/downfall-guild/blob/master/redesign/assets/downfall-tabard.jpg). [Front](https://github.com/illepic/downfall-guild/blob/master/redesign/assets/downfall-tabard-front.jpg). (View "raw" for full resolution)
 1. [Iconic icons](https://useiconic.com/tour/): Chris has a full, paid subscription to this, use them!
 1. [Full list of WoW icons](http://www.wowwiki.com/WoWWiki:WoW_Icons/Icon_List/Images). Would like to see these used *heavily* throughout the site, taxonomy, fields, etc
 1. As part of the "expansion" feature (essentially time-based taxonomy), we'll need to use the expansion logos (also using context here): http://www.wowwiki.com/Expansion
