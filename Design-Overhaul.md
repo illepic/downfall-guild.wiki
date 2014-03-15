@@ -21,6 +21,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 
 1. [ 1 ] DIY has perfect whitespace and illustration:  https://diy.org/skills/rocketeer
 1. [ 1 ] Zurb pretty much nails dense content: http://foundation.zurb.com/docs/index.html
+1. [ 1 ] Scotch.io: http://scotch.io/bar-talk
 1. [ 1 ] Dribble: Dribble has to show a lot of content, plus it uses the "light on top of texture" that I love: http://dribbble.com/teams
 1. [ 1 ] ReadWrite: huge amounts of content, whitespace. http://readwrite.com/
 1. Fireshell, light, content, love that header style: http://getfireshell.com/
