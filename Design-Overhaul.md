@@ -57,7 +57,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 # Resources
 1. Blurred backgrounds: https://www.dropbox.com/sh/7k21t6kh9b3wgd0/TCr7oqp9lC
 1. HUGE pile of game resources: http://www.mmo-champion.com/threads/758437-Huge-Collection-of-WoW-Icons-Interface-Elements-Loading-Screens-etc!
-1. Guild tabard: [Back](https://github.com/illepic/downfall-guild/blob/master/redesign/assets/downfall-tabard.jpg). [Front](https://github.com/illepic/downfall-guild/blob/master/redesign/assets/downfall-tabard-front.jpg). (View "raw" for full resolution)
+1. Guild tabard: [Clean PNG](https://www.dropbox.com/s/qqjtdwq364shtwo/163-1.png), [Back](https://github.com/illepic/downfall-guild/blob/master/redesign/assets/downfall-tabard.jpg). [Front](https://github.com/illepic/downfall-guild/blob/master/redesign/assets/downfall-tabard-front.jpg). (View "raw" for full resolution)
 1. [Iconic icons](https://useiconic.com/tour/): Chris has a full, paid subscription to this, use them!
 1. [Full list of WoW icons](http://www.wowwiki.com/WoWWiki:WoW_Icons/Icon_List/Images). Would like to see these used *heavily* throughout the site, taxonomy, fields, etc
 1. As part of the "expansion" feature (essentially time-based taxonomy), we'll need to use the expansion logos (also using context here): http://www.wowwiki.com/Expansion
