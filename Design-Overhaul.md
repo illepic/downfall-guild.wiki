@@ -55,6 +55,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. Font combinations: futura/museoslab - http://ifontyou.com/combos/79
 
 # Resources
+1. Blurred backgrounds: https://www.dropbox.com/sh/7k21t6kh9b3wgd0/TCr7oqp9lC
 1. HUGE pile of game resources: http://www.mmo-champion.com/threads/758437-Huge-Collection-of-WoW-Icons-Interface-Elements-Loading-Screens-etc!
 1. Guild tabard: [Back](https://github.com/illepic/downfall-guild/blob/master/redesign/assets/downfall-tabard.jpg). [Front](https://github.com/illepic/downfall-guild/blob/master/redesign/assets/downfall-tabard-front.jpg). (View "raw" for full resolution)
 1. [Iconic icons](https://useiconic.com/tour/): Chris has a full, paid subscription to this, use them!
