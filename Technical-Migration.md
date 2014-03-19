@@ -51,7 +51,7 @@ The drupal 6 db is everything: this is gold, save a backup regularly. We are pul
         - setting the d6files symlink is very important
         - The image_assist embeds are now handled with a parent class that filters to media json
         - Remove all the Image "gallery grid, preview, thumbnail" file entries (after full migration)
-        - The Media module requires at least two fallbacks to work: https://www.dropbox.com/s/7gjexww12qzvrr0/Screenshot%202014-03-19%2000.40.42.png
+        - Media needs these display modes visible, don't forget these fuckers: https://www.dropbox.com/s/5da8nyaq6k5c3sb/Screenshot%202014-03-19%2001.11.00.png
     - Organic Groups (raids)
         - UPDATE 10/9/2013: Just make a migration that runs a query, creates nodes, assigns users/content. Should probably run first.
         - THIS REQUIRES UPGRADING OG IN D6 TO THE LATEST VERSION
