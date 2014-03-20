@@ -33,8 +33,8 @@ The drupal 6 db is everything: this is gold, save a backup regularly. We are pul
 1. Role migration - DONE
 1. User migration - DONE
 1. File migration - DONE
-    - ensure that the folder "d6files" is symlinked from the original d6 site
-    - may require this patch to Migrate: http://drupal.org/node/1901648
+  * ensure that the folder "d6files" is symlinked from the original d6 site
+  * may require this patch to Migrate: http://drupal.org/node/1901648
 1. User Picture migration - DONE
     - may require this patch to Migrate: http://drupal.org/node/1901648
 1. Taxonomy term migration - DONE
@@ -52,6 +52,8 @@ The drupal 6 db is everything: this is gold, save a backup regularly. We are pul
         - The image_assist embeds are now handled with a parent class that filters to media json
         - Remove all the Image "gallery grid, preview, thumbnail" file entries (after full migration)
         - Media needs these display modes visible, don't forget these fuckers: https://www.dropbox.com/s/5da8nyaq6k5c3sb/Screenshot%202014-03-19%2001.11.00.png
+        - "Teaser" node type gets "stuck" need to set filefield to another file display type (off of teaser, to something else, back to teaser)
+
     - Organic Groups (raids)
         - UPDATE 10/9/2013: Just make a migration that runs a query, creates nodes, assigns users/content. Should probably run first.
         - THIS REQUIRES UPGRADING OG IN D6 TO THE LATEST VERSION
