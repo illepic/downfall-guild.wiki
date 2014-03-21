@@ -47,6 +47,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. I really like the Lato font used body text here: http://thomashunter.name/blog/the-javascript-event-loop-presentation/
 1. clearinghouse of great design: http://www.dtelepathy.com/blog/inspiration/40-innovative-ui-concepts-dribbble
 1. d3js.org - Amazing hexagon header.
+1. https://variancecharts.com/index.html, great offwhite color, typography, minimalism
 
 # Fonts
 
