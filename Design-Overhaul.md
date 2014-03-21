@@ -24,6 +24,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. [ 1 ] Scotch.io: http://scotch.io/bar-talk
 1. [ 1 ] Dribble: Dribble has to show a lot of content, plus it uses the "light on top of texture" that I love: http://dribbble.com/teams
 1. [ 1 ] A case study of IMDB redesign is a great look at imagery and dense content: https://medium.com/p/2e9e865dd83
+1. [ 1 ] [Treehouse's flat iconography](http://teamtreehouse.com/library/objectoriented-php-basics?cid=1165&utm_content=bufferd6d4c&utm_medium=social&utm_source=plus.google.com&utm_campaign=buffer)
 1. [ 1 ] ReadWrite: huge amounts of content, whitespace. http://readwrite.com/
 1. Fireshell, light, content, love that header style: http://getfireshell.com/
 1. Forefather's group for responsive and texture: http://forefathersgroup.com/
