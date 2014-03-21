@@ -26,6 +26,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. [ 1 ] A case study of IMDB redesign is a great look at imagery and dense content: https://medium.com/p/2e9e865dd83
 1. [ 1 ] [Treehouse's flat iconography](http://teamtreehouse.com/library/objectoriented-php-basics?cid=1165&utm_content=bufferd6d4c&utm_medium=social&utm_source=plus.google.com&utm_campaign=buffer)
 1. [ 1 ] The way Gravitate does their header and front page: http://www.gravitatedesign.com/
+1. [ 1 ] raid hub: http://www.gravitatedesign.com/work/
 1. [ 1 ] ReadWrite: huge amounts of content, whitespace. http://readwrite.com/
 1. Fireshell, light, content, love that header style: http://getfireshell.com/
 1. Forefather's group for responsive and texture: http://forefathersgroup.com/
