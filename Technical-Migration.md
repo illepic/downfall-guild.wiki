@@ -72,3 +72,6 @@ The drupal 6 db is everything: this is gold, save a backup regularly. We are pul
     - Images
     - Organic groups
 1. Menu migration
+
+## Steps
+1. Rsync all files down into local d6 site `cd drupal/d6/sites/www.downfallguild.org/files && rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/sites/www.downfallguild.org/* ./`
