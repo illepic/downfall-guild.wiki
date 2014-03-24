@@ -1,6 +1,6 @@
 ## Outstanding items
+* Migrate organic groups nodes + user membership + content membership (Solution: https://drupal.org/node/2023273)
 * Media embed for images used in comments (see how it's done in Node)
-* Migrate organic groups nodes + user membership + content membership
 * Polls?
 
 ## Approach
@@ -86,7 +86,7 @@ DownfallD2DNodeDfImage - DONE
 * "Teaser" node type gets "stuck" need to set filefield to another file display type (off of teaser, to something else, back to teaser)
 
 ### Node migration - Organic Groups (raid)
-UPDATE 10/9/2013: Just make a migration that runs a query, creates nodes, assigns users/content. Should probably run first.
+SOLUTION: https://drupal.org/node/2023273
 UPDATE: 2014/03/23: OG works with migrate out of the box. SHOULD be able to use an og migrate class to create new groups.
 
 ### Comment migration
