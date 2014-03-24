@@ -27,51 +27,76 @@ The drupal 6 db is everything: this is gold, save a backup regularly. We are pul
 
 ## Migration Outline
 
-[See the list here for D2D migrations (bottom).](http://drupal.org/node/1813498)
+* Visible in local dev site at : /admin/content/migrate/groups/DownfallD2DMigration
+* [See the list here for D2D migrations (bottom).](http://drupal.org/node/1813498)
+* Roughly in order below
 
-1. Input formats - DONE
-1. Role migration - DONE
-1. User migration - DONE
-1. File migration - DONE
-  * ensure that the folder "d6files" is symlinked from the original d6 site
-  * may require this patch to Migrate: http://drupal.org/node/1901648
-1. User Picture migration - DONE
-    - may require this patch to Migrate: http://drupal.org/node/1901648
-1. Taxonomy term migration - DONE
-1. Node migration
-    - Blogs - DONE
-    - Pages - DONE, merged to Article
-    - Stories - DONE, merged to Article
-    - Guild apps - DONE, includes image field mapping (POSSIBLY move to Media module for images once it's working below)
-    - Forum Posts - DONE, a little re-org is necessary (at term level).
-        - Migrate module has a shitty time with line 1234ish (if (!$destids)) ..., comment out to continue
-    - Events - DONE, both old types merged into new Event type
-    - Book pages - DONE, All content comes over BUT Hierarchy is not, fix query to set.
-    - Images (nodes from Image module)
-        - setting the d6files symlink is very important
-        - The image_assist embeds are now handled with a parent class that filters to media json
-        - Remove all the Image "gallery grid, preview, thumbnail" file entries (after full migration)
-        - Media needs these display modes visible, don't forget these fuckers: https://www.dropbox.com/s/5da8nyaq6k5c3sb/Screenshot%202014-03-19%2001.11.00.png
-        - "Teaser" node type gets "stuck" need to set filefield to another file display type (off of teaser, to something else, back to teaser)
+### User pictures
+DownfallD2DPictures. DONE
 
-    - Organic Groups (raids)
-        - UPDATE 10/9/2013: Just make a migration that runs a query, creates nodes, assigns users/content. Should probably run first.
-        - THIS REQUIRES UPGRADING OG IN D6 TO THE LATEST VERSION
-        - We have to copy the og d6 tables to the DRUPAL 7 database, possibly, og_migrate_api() in og.module.
-        - D6 tables it's looking for: demo_d6 > d6_og, demo_og_ui > d6_og_ui, demo_og_ancestry > d6_og_ancestry
-        - Basically, OG migrate is looking for tables IN our database, it's not connecting to external database. Might be able to get around this with more experiments.
-        - Must delete og rows in field_config_instance, otherwise, can't enable og after uninstalling
-1. Comment migration - ALL COMMENTS NEED image_assist solved first (so all Image migrated)
-    - Blog
-    - Pages
-    - Stories
-    - Guild apps
-    - Forums posts
-    - Events
-    - Book pages - A lot of nodes do not exist, fixing above
-    - Images
-    - Organic groups
-1. Menu migration
+### Roles
+DownfallD2DRoles - DONE
+
+### Users
+DownfallD2DUser - DONE
+
+### File migration
+DownfallD2DFiles - DONE
+
+Note: d7/sites/default/d6files symlinks to "../../../d6/sites/www.downfallguild.org/files" (This is in git already)
+
+### Taxonomy term migration
+* WoW - DownfallD2DTermWoW - DONE
+* Gallery - DownfallD2DTermGallery - DONE
+* Forums - DownfallD2DTermForums - DONE
+
+### Node migration - Blog
+* Blogs - DONE
+
+### Node migration - Page
+* Pages - DONE, merged to Article
+
+### Node migration - Story
+* Stories - DONE, merged to Article
+
+### Node migration - GuildApp
+* Guild apps - DONE, includes image field mapping (POSSIBLY move to Media module for images once it's working below)
+
+###  Node migration - Forum
+* Forum Posts - DONE, a little re-org is necessary (maybe not?)
+
+### Node migration - Date
+* DownfallD2DNodeDate
+* DownfallD2DNodeDateOld
+
+### Node migration - Book
+DownfallD2DNodeBook - DONE, All content comes over BUT Hierarchy is not. Just fix by hand after launch.
+
+### Node migration - Image
+Nodes from Image module.
+DownfallD2DNodeDfImage - DONE
+* The image_assist embeds are now handled with a parent class that filters to media json
+* Remove all the Image "gallery grid, preview, thumbnail" file entries (after full migration)
+* Media needs these display modes visible, don't forget these fuckers: https://www.dropbox.com/s/5da8nyaq6k5c3sb/Screenshot%202014-03-19%2001.11.00.png
+* "Teaser" node type gets "stuck" need to set filefield to another file display type (off of teaser, to something else, back to teaser)
+
+### Node migration - Organic Groups (raid)
+UPDATE 10/9/2013: Just make a migration that runs a query, creates nodes, assigns users/content. Should probably run first.
+UPDATE: 2014/03/23: OG works with migrate out of the box. SHOULD be able to use an og migrate class to create new groups.
+
+### Comment migration
+ALL COMMENTS NEED image_assist solved first (so all Image migrated)
+* Blog
+* Pages
+* Stories
+* Guild apps
+* Forums posts
+* Events
+* Book pages - A lot of nodes do not exist, fixing above
+* Images
+* Organic groups
+
+### Menu migration
 
 ## Steps
 1. Rsync all files down into local d6 site `cd drupal/d6/sites/www.downfallguild.org/files && rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/sites/www.downfallguild.org/* ./`
