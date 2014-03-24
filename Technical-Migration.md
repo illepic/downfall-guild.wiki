@@ -1,3 +1,8 @@
+## Outstanding items
+* Media embed for images used in comments (see how it's done in Node)
+* Migrate organic groups nodes + user membership + content membership
+* Polls?
+
 ## Approach
 After trying to do a straight upgrade on the existing site, it was determined we'd port content into a fresh Drupal 7 install instead. Mainly using the [Migrate](http://www.drupal.org/project/migrate), [Migrate D2D](http://drupal.org/project/migrate_d2d), and [Features](http://www.drupal.org/project/features), we can build up a much cleaner platform - and remove 5 years of cruft and fluff.
 
