@@ -1,5 +1,6 @@
 ## Outstanding items
 * Migrate organic groups nodes + user membership + content membership (Solution: https://drupal.org/node/2023273)
+* Get Media WYSIWYG module enabled in Features, get its input filter (on filtered and full html input formats) into features as well
 * Polls?
 
 ## Approach
