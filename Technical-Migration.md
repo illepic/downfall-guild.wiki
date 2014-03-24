@@ -1,6 +1,5 @@
 ## Outstanding items
 * Migrate organic groups nodes + user membership + content membership (Solution: https://drupal.org/node/2023273)
-* Media embed for images used in comments (see how it's done in Node)
 * Polls?
 
 ## Approach
@@ -90,7 +89,7 @@ SOLUTION: https://drupal.org/node/2023273
 UPDATE: 2014/03/23: OG works with migrate out of the box. SHOULD be able to use an og migrate class to create new groups.
 
 ### Comment migration
-ALL COMMENTS NEED image_assist solved first (so all Image migrated)
+Image assist -> media blob appears to work!
 * Blog
 * Pages
 * Stories
