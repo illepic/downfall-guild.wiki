@@ -1,4 +1,5 @@
 ## Outstanding items
+* Circle back around to file imports
 * RAID content migration!
 *  DONE: Migrate organic groups nodes + user membership + content membership (Solution: https://drupal.org/node/2023273)
 * Get Media WYSIWYG module enabled in Features, get its input filter (on filtered and full html input formats) into features as well - CHANGE FROM media_preview TO SOMETHING SAFER (media_preview is used within the UI for media images)
