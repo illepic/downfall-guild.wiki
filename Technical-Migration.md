@@ -1,6 +1,6 @@
 ## Outstanding items
-* Get Media WYSIWYG module enabled in Features, get its input filter (on filtered and full html input formats) into features as well - CHANGE FROM media_preview TO SOMETHING SAFER (media_preview is used within the UI for media images)
 * Permissions for forums
+* Get Media WYSIWYG module enabled in Features, get its input filter (on filtered and full html input formats) into features as well - CHANGE FROM media_preview TO SOMETHING SAFER (media_preview is used within the UI for media images)
 * DONE: Raid content migration: Forums, Dates, Images.
 * DONE: Polls? (No)
 * DONE (works fine): Circle back around to file imports
