@@ -19,7 +19,9 @@ After trying to do a straight upgrade on the existing site, it was determined we
 * db dump: `mysqldump -u illepic_downfall -p illepic_downfall | gzip > df.sql.gz`
 
 ## Important links
+* [Migration of OG 6 to OG 7](https://drupal.org/comment/7784969#comment-7784969)
 * [Commonly implemented migration methods: prepareRow(), prepare(), complete(), createStub();](http://drupal.org/node/1132582)
+* [See the list here for D2D migrations (bottom).](http://drupal.org/node/1813498)
 
 ## Repository Explanation
 
@@ -37,22 +39,20 @@ The drupal 6 db is everything: this is gold, save a backup regularly. We are pul
 ## Migration Outline
 
 * Visible in local dev site at : /admin/content/migrate/groups/DownfallD2DMigration
-* [See the list here for D2D migrations (bottom).](http://drupal.org/node/1813498)
 * Roughly in order below
+* All nodes and comments include parsing of body content to convert embedded images tags to embedded media 2.0 tags
 
 ### User pictures
-DownfallD2DPictures. DONE
+DownfallD2DPictures. DONE. We import user pictures before users.
 
 ### Roles
-DownfallD2DRoles - DONE
+DownfallD2DRoles - DONE. Roles needed for users.
 
 ### Users
-DownfallD2DUser - DONE
+DownfallD2DUser - DONE. Finally users.
 
 ### File migration
-DownfallD2DFiles - DONE
-
-Note: d7/sites/default/d6files symlinks to "../../../d6/sites/www.downfallguild.org/files" (This is in git already)
+DownfallD2DFiles - DONE. Note: d7/sites/default/d6files symlinks to "../../../d6/sites/www.downfallguild.org/files" (This is in git already)
 
 ### Taxonomy term migration
 * WoW - DownfallD2DTermWoW - DONE
@@ -62,14 +62,18 @@ Note: d7/sites/default/d6files symlinks to "../../../d6/sites/www.downfallguild.
 ### Node migration - Blog
 * Blogs - DONE
 
+### Node migration - Organic Groups (raid)
+DownfallD2DNodeRaid. DONE.
+We import all Raid nodes (with are themselves Organic Groups) first. Features ensures they are set as "Group nodes". The nids here are used by other group content nodes to determine if they are members of this node. https://drupal.org/node/2023273. Every node type below that might be group content has a migration that follows it to set it's group.
+
 ### Node migration - Page
-* Pages - DONE, merged to Article
+* Pages - DONE, merged to Article. Can optionally be group content.
 
 ### Node migration - Story
-* Stories - DONE, merged to Article
+* Stories - DONE, merged to Article. Can optionally be group content.
 
 ### Node migration - GuildApp
-* Guild apps - DONE, includes image field mapping (POSSIBLY move to Media module for images once it's working below)
+* Guild apps - DONE.
 
 ###  Node migration - Forum
 * Forum Posts - DONE, a little re-org is necessary (maybe not?)
@@ -82,16 +86,12 @@ Note: d7/sites/default/d6files symlinks to "../../../d6/sites/www.downfallguild.
 DownfallD2DNodeBook - DONE, All content comes over BUT Hierarchy is not. Just fix by hand after launch.
 
 ### Node migration - Image
-Nodes from Image module.
 DownfallD2DNodeDfImage - DONE
+* Nodes from Image module.
 * The image_assist embeds are now handled with a parent class that filters to media json
 * Remove all the Image "gallery grid, preview, thumbnail" file entries (after full migration)
 * Media needs these display modes visible, don't forget these fuckers: https://www.dropbox.com/s/5da8nyaq6k5c3sb/Screenshot%202014-03-19%2001.11.00.png
 * "Teaser" node type gets "stuck" need to set filefield to another file display type (off of teaser, to something else, back to teaser)
-
-### Node migration - Organic Groups (raid)
-SOLUTION: https://drupal.org/node/2023273
-UPDATE: 2014/03/23: OG works with migrate out of the box. SHOULD be able to use an og migrate class to create new groups.
 
 ### Comment migration
 Image assist -> media blob appears to work!
@@ -109,3 +109,4 @@ Image assist -> media blob appears to work!
 
 ## Steps
 1. Rsync all files down into local d6 site `cd drupal/d6/sites/www.downfallguild.org/files && rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/sites/www.downfallguild.org/* ./`
+2. Enable DF features module, which will enable a lot of other modules.
