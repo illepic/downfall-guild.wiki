@@ -21,6 +21,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 
 1. [ 1 ] DIY has perfect whitespace and illustration:  https://diy.org/skills/rocketeer
 1. [ 1 ] Zurb pretty much nails dense content: http://foundation.zurb.com/docs/index.html
+1. [ 1 ] May as well just look at smashing. http://www.smashingmagazine.com/2014/04/01/freebie-flat-icon-set-60-icons-png-svg-eps-psd-ai/
 1. [ 1 ] Scotch.io: http://scotch.io/bar-talk
 1. [ 1 ] Dribble: Dribble has to show a lot of content, plus it uses the "light on top of texture" that I love: http://dribbble.com/teams
 1. [ 1 ] A case study of IMDB redesign is a great look at imagery and dense content: https://medium.com/p/2e9e865dd83
