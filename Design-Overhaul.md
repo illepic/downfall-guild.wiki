@@ -19,6 +19,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 
 ## Overall Design
 
+1. Forums should do this: http://try.discourse.org/
 1. [ 1 ] DIY has perfect whitespace and illustration:  https://diy.org/skills/rocketeer
 1. [ 1 ] Zurb pretty much nails dense content: http://foundation.zurb.com/docs/index.html
 1. [ 1 ] May as well just look at smashing. http://www.smashingmagazine.com/2014/04/01/freebie-flat-icon-set-60-icons-png-svg-eps-psd-ai/
