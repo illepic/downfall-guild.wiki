@@ -16,10 +16,15 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. [ 1 ] For more texture, wowwiki does incredibly well: http://www.wowwiki.com/WoWWiki:WoW_Icons/Icon_List/Images, http://www.wowwiki.com/Expansion
 1. WoWInsider: notice the way they use the context images for stuff. gives it that "texture". http://wow.joystiq.com/
 1. MacroWoW has good texture and wow-feel: http://macro-wow.com/
+1. Pull instance graphics from the armory
+
+## Forum design
+
+1. Discourse-style: http://try.discourse.org/
+1. Ars Technica style: http://arstechnica.com/civis/index.php
 
 ## Overall Design
 
-1. Forums should do this: http://try.discourse.org/
 1. [ 1 ] DIY has perfect whitespace and illustration:  https://diy.org/skills/rocketeer
 1. [ 1 ] Zurb pretty much nails dense content: http://foundation.zurb.com/docs/index.html
 1. [ 1 ] May as well just look at smashing. http://www.smashingmagazine.com/2014/04/01/freebie-flat-icon-set-60-icons-png-svg-eps-psd-ai/
