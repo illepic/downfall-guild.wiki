@@ -23,18 +23,23 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. Discourse-style: http://try.discourse.org/
 1. Ars Technica style: http://arstechnica.com/civis/index.php
 
+## Content and media design
+
+1. Mashable wins. Basically do mashable.
+1. http://www.webdesignerdepot.com/2014/04/how-to-beat-the-paradox-of-choice-in-ui-design/
+1. Smashing. http://www.smashingmagazine.com/2014/04/01/freebie-flat-icon-set-60-icons-png-svg-eps-psd-ai/
+
 ## Overall Design
 
-1. [ 1 ] DIY has perfect whitespace and illustration:  https://diy.org/skills/rocketeer
-1. [ 1 ] Zurb pretty much nails dense content: http://foundation.zurb.com/docs/index.html
-1. [ 1 ] May as well just look at smashing. http://www.smashingmagazine.com/2014/04/01/freebie-flat-icon-set-60-icons-png-svg-eps-psd-ai/
-1. [ 1 ] Scotch.io: http://scotch.io/bar-talk
-1. [ 1 ] Dribble: Dribble has to show a lot of content, plus it uses the "light on top of texture" that I love: http://dribbble.com/teams
-1. [ 1 ] A case study of IMDB redesign is a great look at imagery and dense content: https://medium.com/p/2e9e865dd83
-1. [ 1 ] [Treehouse's flat iconography](http://teamtreehouse.com/library/objectoriented-php-basics?cid=1165&utm_content=bufferd6d4c&utm_medium=social&utm_source=plus.google.com&utm_campaign=buffer)
-1. [ 1 ] The way Gravitate does their header and front page: http://www.gravitatedesign.com/
-1. [ 1 ] raid hub: http://www.gravitatedesign.com/work/
-1. [ 1 ] ReadWrite: huge amounts of content, whitespace. http://readwrite.com/
+1. DIY has perfect whitespace and illustration:  https://diy.org/skills/rocketeer
+1. Zurb pretty much nails dense content: http://foundation.zurb.com/docs/index.html
+1.  Scotch.io: http://scotch.io/bar-talk
+1.  Dribble: Dribble has to show a lot of content, plus it uses the "light on top of texture" that I love: http://dribbble.com/teams
+1. A case study of IMDB redesign is a great look at imagery and dense content: https://medium.com/p/2e9e865dd83
+1. [Treehouse's flat iconography](http://teamtreehouse.com/library/objectoriented-php-basics?cid=1165&utm_content=bufferd6d4c&utm_medium=social&utm_source=plus.google.com&utm_campaign=buffer)
+1. The way Gravitate does their header and front page: http://www.gravitatedesign.com/
+1. raid hub: http://www.gravitatedesign.com/work/
+1. ReadWrite: huge amounts of content, whitespace. http://readwrite.com/
 1. Fireshell, light, content, love that header style: http://getfireshell.com/
 1. Forefather's group for responsive and texture: http://forefathersgroup.com/
 1. 45Royale, not as good after the redesign, but still clean: http://45royale.com/
