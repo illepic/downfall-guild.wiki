@@ -28,6 +28,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. Mashable wins. Basically do mashable.
 1. http://www.webdesignerdepot.com/2014/04/how-to-beat-the-paradox-of-choice-in-ui-design/
 1. Smashing. http://www.smashingmagazine.com/2014/04/01/freebie-flat-icon-set-60-icons-png-svg-eps-psd-ai/
+1. Vice does this well:http://motherboard.vice.com/read/uncontacted-tribes-die-instantly-after-we-meet-them?trk_source=popular
 
 ## Overall Design
 
