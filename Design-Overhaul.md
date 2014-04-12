@@ -73,7 +73,12 @@ We're looking for something light, clean, and responsive. This site *will* use F
 1. League Gothic + Proxima Nova: http://ifontyou.com/combos/40
 1. Font combinations: futura/museoslab - http://ifontyou.com/combos/79
 
+# Color Palletes
+
+1. http://www.colourlovers.com/palette/1930/cheer_up_emo_kid
+
 # Resources
+
 1. Blurred backgrounds: https://www.dropbox.com/sh/7k21t6kh9b3wgd0/TCr7oqp9lC
 1. HUGE pile of game resources: http://www.mmo-champion.com/threads/758437-Huge-Collection-of-WoW-Icons-Interface-Elements-Loading-Screens-etc!
 1. Guild tabard: [Clean PNG](https://www.dropbox.com/s/qqjtdwq364shtwo/163-1.png), [Back](https://github.com/illepic/downfall-guild/blob/master/redesign/assets/downfall-tabard.jpg). [Front](https://github.com/illepic/downfall-guild/blob/master/redesign/assets/downfall-tabard-front.jpg). (View "raw" for full resolution)
