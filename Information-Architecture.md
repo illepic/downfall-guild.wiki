@@ -33,6 +33,7 @@ This page in the wiki will be dedicated to identifying and describing features o
 
 ## New Features
 
+* [Twitch stream alert](Twitch Stream alert)
 * [Characters](Characters)
 * [Guides](Guides)
 * [Media](Media)
