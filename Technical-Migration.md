@@ -48,6 +48,7 @@ DownfallD2DRoles - DONE. Roles needed for users.
 
 ### Users
 DownfallD2DUser - DONE. Finally users.
+NOTE: NOT DONE. 82 users not transferring. FIX.
 
 ### File migration
 DownfallD2DFiles - DONE. Note: d7/sites/default/d6files symlinks to "../../../d6/sites/www.downfallguild.org/files" (This is in git already)
