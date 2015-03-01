@@ -1,11 +1,6 @@
 ## Outstanding items
-* Permissions for forums
+* Permissions for forums - forum_access as big sql query, update gulpfile to include \`drush sql-connect\` < my-sql-file.sql
 * Get Media WYSIWYG module enabled in Features, get its input filter (on filtered and full html input formats) into features as well - CHANGE FROM media_preview TO SOMETHING SAFER (media_preview is used within the UI for media images)
-* DONE: Raid content migration: Forums, Dates, Images.
-* DONE: Polls? (No)
-* DONE (works fine): Circle back around to file imports
-* DONE: Migrate organic groups nodes + user membership + content membership (Solution: https://drupal.org/node/2023273)
-* DONE: Finish raid field migration
 
 ## Approach
 After trying to do a straight upgrade on the existing site, it was determined we'd port content into a fresh Drupal 7 install instead. Mainly using the [Migrate](http://www.drupal.org/project/migrate), [Migrate D2D](http://drupal.org/project/migrate_d2d), and [Features](http://www.drupal.org/project/features), we can build up a much cleaner platform - and remove 5 years of cruft and fluff.
