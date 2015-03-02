@@ -1,5 +1,6 @@
 ## Outstanding items
-* Permissions for forums - forum_access as big sql query, update gulpfile to include \`drush sql-connect\` < my-sql-file.sql, also need node_access to come over as well.
+* Front page.
+* DONE: Permissions for forums - forum_access as big sql query, update gulpfile to include \`drush sql-connect\` < my-sql-file.sql, also need node_access to come over as well.
 * Get Media WYSIWYG module enabled in Features, get its input filter (on filtered and full html input formats) into features as well - CHANGE FROM media_preview TO SOMETHING SAFER (media_preview is used within the UI for media images)
 
 ## Approach
