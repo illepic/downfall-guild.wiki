@@ -29,6 +29,20 @@ Folder structure:
 
 The drupal 6 db is everything: this is gold, save a backup regularly. We are pulling into a "blank" d7 site for migration testing.
 
+Webfaction
+* D6
+  * db: illepic_downfall
+  * user: illepic_downfall
+  * password: rdqZFBHo2g1p
+* D7
+  * db: db_df_d7
+  * user: u_df_d7
+  * password: 2H4H2GWzKyxS
+
+Local
+* D6
+* D7
+
 ## Migration Outline
 
 * Visible in local dev site at : /admin/content/migrate/groups/DownfallD2DMigration
