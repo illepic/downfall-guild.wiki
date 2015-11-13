@@ -20,7 +20,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 
 ## Forum design
 
-1. Honestly, treehouse community is best: https://teamtreehouse.com/community. Our forum should be a single stream (like threehouse community and Discourse) where all posts run inline tagged well. No need for sub forums, people don't hunt through those anyway. Will also help surface a lot more activity.
+1. Honestly, treehouse community is best: https://teamtreehouse.com/community. Our forum should be a single stream (like threehouse community and Discourse) where all posts run inline tagged well. No need for sub forums, people don't hunt through those anyway. Will also help surface a lot more activity. Similar font: https://www.google.com/fonts/specimen/Varela+Round
 1. Discourse-style: http://try.discourse.org/
 1. Ars Technica style: http://arstechnica.com/civis/index.php
 1. Look into ThemeForest: http://themeforest.net/item/youplay-gaming-wordpress-template/full_screen_preview/11959042
