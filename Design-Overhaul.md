@@ -20,6 +20,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 
 ## Forum design
 
+1. Honestly, treehouse community is best: https://teamtreehouse.com/community
 1. Discourse-style: http://try.discourse.org/
 1. Ars Technica style: http://arstechnica.com/civis/index.php
 1. Look into ThemeForest: http://themeforest.net/item/youplay-gaming-wordpress-template/full_screen_preview/11959042
