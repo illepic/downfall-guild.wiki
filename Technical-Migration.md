@@ -122,6 +122,13 @@ Rsync all files down into local d6 site `cd drupal/d6/sites/www.downfallguild.or
 
 ## D8 Migration
 
+Symlink from web to build:
+
+````
+cd project/web/drupal/d8/modules/
+ln -s ../../../../build/dev/d8/modules/custom custom
+````
+
 Enable migrate, migrate_plus, migrate_upgrade, migrate_tools
 
 ````
@@ -144,3 +151,21 @@ Import in the following order:
 * user_profile_entity_display
 * user_profile_entity_form_display
 * d6_profile_values
+* d6_taxonomy_vocabulary
+* d6_taxonomy_term  
+* d6_node_type
+* d6_node_settings
+* d6_view_modes
+* d6_field
+* d6_field_instance
+* d6_field_instance_widget_settings
+* d6_field_formatter_settings
+* d6_upload_field
+* d6_upload_field_instance
+* d6_comment_type
+* d6_comment_field
+* d6_comment_field_instance
+* d6_node__image
+* d6_node_revision__image
+* d6_node_blog
+* d6_nod_revision__blog
