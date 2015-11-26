@@ -132,3 +132,9 @@ Import in the following order:
 1. d6_filter_format
 1. d6_user_role
 1. d6_file
+1. user_picture_file
+1. user_picture_field
+1. user_picture_field_instance
+1. user_picture_entity_display
+1. user_picture_entity_form_display
+1. d6_user
