@@ -139,7 +139,7 @@ Import in the following order:
 * d6_filter_format
 * d6_user_role
 * d6_file
-* d6_imagecache_presets 
+* d6_imagecache_presets (Work with the order here around getting images to show correctly)
 * user_picture_file
 * user_picture_field
 * user_picture_field_instance
