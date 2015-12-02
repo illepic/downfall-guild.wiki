@@ -118,7 +118,7 @@ Image assist -> media blob appears to work!
 
 ## Files
 
-Rsync all files down into local d6 site `cd drupal/d6/sites/www.downfallguild.org/files && rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/sites/www.downfallguild.org/* ./`
+Rsync all files down into local d6 site `cd drupal/d6/sites/www.downfallguild.org/files && rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/sites/www.downfallguild.org/files/* ./`
 
 ## D8 Migration
 
