@@ -6,4 +6,4 @@ Exists on old site? Yes
 
 ## Major changes from old to new site
 
-Since we are moving to a unified Post concept, blogs can be easily filterable by person.
+Since we are moving to a unified Post concept, blogs can be easily filterable by person. So there will no longer be a blog content type.
