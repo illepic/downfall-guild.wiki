@@ -152,7 +152,7 @@ Import in the following order:
 * d6_file
 * d6_imagecache_presets (Work with the order here around getting images to show correctly)
 * d6_taxonomy_vocabulary
-* d6_taxonomy_term  
+* d6_taxonomy_term
 * d6_node_type
 * d6_node_settings
 * d6_view_modes
