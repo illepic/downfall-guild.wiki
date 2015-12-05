@@ -32,9 +32,12 @@ Folder structure:
       * d8
 * redesign - patternlab work
 
-Local
+## Databases
+
 * D6: see config.yaml
 * D8: see config.yaml
+
+How to sync databases from remote?
 
 ## Migration Outline
 
@@ -45,48 +48,48 @@ Local
 ### User pictures
 DownfallD2DPictures. DONE. We import user pictures before users.
 
-### Roles
+### D7 Roles
 DownfallD2DRoles - DONE. Roles needed for users.
 
-### Users
+### D7 Users
 DownfallD2DUser - DONE. Finally users.
 NOTE: NOT DONE. 82 users not transferring. FIX.
 
-### File migration
+### D7 File migration
 DownfallD2DFiles - DONE. Note: d7/sites/default/d6files symlinks to "../../../d6/sites/www.downfallguild.org/files" (This is in git already)
 
-### Taxonomy term migration
+### D7 Taxonomy term migration
 * WoW - DownfallD2DTermWoW - DONE
 * Gallery - DownfallD2DTermGallery - DONE
 * Forums - DownfallD2DTermForums - DONE
 
-### Node migration - Blog
+### D7 Node migration - Blog
 * Blogs - DONE
 
-### Node migration - Organic Groups (raid)
+### D7 Node migration - Organic Groups (raid)
 DownfallD2DNodeRaid. DONE.
 We import all Raid nodes (with are themselves Organic Groups) first. Features ensures they are set as "Group nodes". The nids here are used by other group content nodes to determine if they are members of this node. https://drupal.org/node/2023273. Every node type below that might be group content has a migration that follows it to set it's group.
 
-### Node migration - Page
+### D7 Node migration - Page
 * Pages - DONE, merged to Article. Can optionally be group content.
 
-### Node migration - Story
+### D7 Node migration - Story
 * Stories - DONE, merged to Article. Can optionally be group content.
 
-### Node migration - GuildApp
+### D7 Node migration - GuildApp
 * Guild apps - DONE.
 
-###  Node migration - Forum
+### D7 Node migration - Forum
 * Forum Posts - DONE, a little re-org is necessary (maybe not?)
 
-### Node migration - Date
+### D7 Node migration - Date
 * DownfallD2DNodeDate
 * DownfallD2DNodeDateOld
 
-### Node migration - Book
+### D7 Node migration - Book
 DownfallD2DNodeBook - DONE, All content comes over BUT Hierarchy is not. Just fix by hand after launch.
 
-### Node migration - Image
+### D7 Node migration - Image
 DownfallD2DNodeDfImage - DONE
 * Nodes from Image module.
 * The image_assist embeds are now handled with a parent class that filters to media json
@@ -94,7 +97,7 @@ DownfallD2DNodeDfImage - DONE
 * Media needs these display modes visible, don't forget these fuckers: https://www.dropbox.com/s/5da8nyaq6k5c3sb/Screenshot%202014-03-19%2001.11.00.png
 * "Teaser" node type gets "stuck" need to set filefield to another file display type (off of teaser, to something else, back to teaser)
 
-### Comment migration
+### D7 Comment migration
 Image assist -> media blob appears to work!
 * Blog
 * Pages
@@ -106,28 +109,29 @@ Image assist -> media blob appears to work!
 * Images
 * Organic groups
 
-### Menu migration
-
 ## Files
 
-Rsync all files down into local d6 site `cd drupal/d6/sites/www.downfallguild.org/files && rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/sites/www.downfallguild.org/files/* ./`
+Rsync all files down into local d6 site:
 
-## D8 Migration
+    cd drupal/d6/sites/www.downfallguild.org/files && rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/sites/www.downfallguild.org/files/* ./`
+
+# D8 Migration
 
 Symlink from web to build:
 
-````
-cd project/web/drupal/d8/modules/
-ln -s ../../../../build/dev/d8/modules/custom custom
-````
+    cd project/web/drupal/d8/modules/
+    ln -s ../../../../build/dev/d8/modules/custom custom
 
 Enable migrate, migrate_plus, migrate_upgrade, migrate_tools
 
-````
-drush migrate-upgrade --legacy-db-url="mysql://dfdbuser:dfdbpass@127.0.0.1/downfall_d6" --legacy-db-prefix="demo_" --legacy-root="http://d6.local.downfallguild.org" --configure-only
-````
+    drush en migrate migrate_plus migrate_upgrade migrate_tools -y
 
-Import in the following order:
+Set up first migrate analysis
+
+    drush migrate-upgrade --legacy-db-url="mysql://dfdbuser:dfdbpass@127.0.0.1/downfall_d6" --legacy-db-prefix="demo_" --legacy-root="http://d6.local.downfallguild.org" --configure-only
+
+## D8 Import in the following order:
+
 * d6_filter_format // NOTE: stop here and delete/dupes and resave all to remove dead filters
 * d6_user_role
 * user_picture_file
