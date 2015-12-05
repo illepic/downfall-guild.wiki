@@ -6,4 +6,4 @@ Exists on old site? Yes
 
 ## Major changes from old to new site
 
-(stuff here about major functionality differences)
+Since we are moving to a unified Post concept, blogs can be easily filterable by person.
