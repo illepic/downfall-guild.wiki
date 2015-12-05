@@ -3,7 +3,7 @@
 1. [Intro](Home)
 1. [Design Overhaul](Design-Overhaul)
 1. [Information Architecture] (Information Architecture)
-1. [Technical Migration](Technical Migration)
+1. [Technical Migration D8](Technical Migration D8)
 
 # Wat do
 
