@@ -136,21 +136,21 @@ drush migrate-upgrade --legacy-db-url="mysql://dfdbuser:dfdbpass@127.0.0.1/downf
 ````
 
 Import in the following order:
-* d6_filter_format
+* d6_filter_format // NOTE: stop here and delete/dupes and resave all to remove dead filters
 * d6_user_role
-* d6_file
-* d6_imagecache_presets (Work with the order here around getting images to show correctly)
 * user_picture_file
 * user_picture_field
 * user_picture_field_instance
 * user_picture_entity_display
 * user_picture_entity_form_display
-* d6_user
+* d6_user // All user picture fields must come before user import
 * user_profile_field
 * user_profile_field_instance
 * user_profile_entity_display
 * user_profile_entity_form_display
 * d6_profile_values
+* d6_file
+* d6_imagecache_presets (Work with the order here around getting images to show correctly)
 * d6_taxonomy_vocabulary
 * d6_taxonomy_term  
 * d6_node_type
