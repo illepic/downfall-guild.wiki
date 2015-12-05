@@ -1,18 +1,16 @@
-## Outstanding items
-* Front page.
-* DONE: Permissions for forums - forum_access as big sql query, update gulpfile to include \`drush sql-connect\` < my-sql-file.sql, also need node_access to come over as well.
-* Get Media WYSIWYG module enabled in Features, get its input filter (on filtered and full html input formats) into features as well - CHANGE FROM media_preview TO SOMETHING SAFER (media_preview is used within the UI for media images)
-
 ## Approach
-After trying to do a straight upgrade on the existing site, it was determined we'd port content into a fresh Drupal 7 install instead. Mainly using the [Migrate](http://www.drupal.org/project/migrate), [Migrate D2D](http://drupal.org/project/migrate_d2d), and [Features](http://www.drupal.org/project/features), we can build up a much cleaner platform - and remove 5 years of cruft and fluff.
-
-* The custom migrate module is migratedf
-* The custom features module is migratedf_features
+Using migrate, migrate_upgrade, migrate_tools, migrate_plus and this guide: https://www.drupal.org/node/2257723
 
 ## Useful commands
-* Use rsync (from within local/htdocs/downfal/d6) to PULL FROM REMOTE: `rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/ ./`
-* Zip all and hidden files from downfall dir to temp proj folder on server (after ssh in): `tar cvzf ~/projects/df-up/df_files.tar.gz ~/webapps/downfall_drupal/`
-* db dump from webfaction/webapps/downfall_drupal/sites/www.downfallguild.org: `drush sql-dump --result-file --gzip` (saves dump to webfaction/drush-backups/illepic_downfall)
+
+D6 complete file sync from remote to local, from within Vagrant box (requires SSH password):  
+
+    cd /var/www/df/web/drupal/d6
+    rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/ ./
+
+DB dump from hosting webfaction/webapps/downfall_drupal/sites/www.downfallguild.org:
+
+    drush sql-dump --result-file --gzip` (saves dump to webfaction/drush-backups/illepic_downfall)
 
 ## Important links
 * [Migration of OG 6 to OG 7](https://drupal.org/comment/7784969#comment-7784969)
