@@ -23,8 +23,13 @@ Folder structure:
 
 * env - Holds the Vagrant box. Run Vagrant commands from here
 * project- Vagrant shared directory
-  * build
-  * web 
+  * build - Custom written code goes here
+    * dev
+      * d6, d7, d8 - Drupal specific custom code
+  * web - Auto builds go here, roots of sites served below
+    * drupal
+      * d6
+      * d8
 * redesign - patternlab work
 
 Local
