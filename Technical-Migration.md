@@ -21,7 +21,10 @@ DB dump from hosting webfaction/webapps/downfall_drupal/sites/www.downfallguild.
 
 Folder structure:
 
-* drupal - holds the d6 and d7 sites.
+* env - Holds the Vagrant box. Run Vagrant commands from here
+* project- Vagrant shared directory
+  * build
+  * web 
 * redesign - patternlab work
 
 Local
