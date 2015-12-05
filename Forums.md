@@ -6,4 +6,4 @@ Exists on old site? Yes
 
 ## Major changes from old to new site
 
-(stuff here about major functionality differences)
+We're moving to a single feed that is tagged and filterable, a la: https://teamtreehouse.com/community
