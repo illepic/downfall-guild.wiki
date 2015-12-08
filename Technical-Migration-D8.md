@@ -43,7 +43,8 @@ How to sync databases from remote?
 
 Rsync all files down into local d6 site:
 
-    cd drupal/d6/sites/www.downfallguild.org/files && rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/sites/www.downfallguild.org/files/* ./`
+    cd /var/www/df/web/d6
+    rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/ ./
 
 # D8 Migration
 
