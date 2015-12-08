@@ -5,7 +5,7 @@ Using migrate, migrate_upgrade, migrate_tools, migrate_plus and this guide: http
 
 D6 complete file sync from remote to local, from within Vagrant box (requires SSH password):  
 
-    cd /var/www/df/web/drupal/d6
+    cd /var/www/df/web/d6
     rsync -zvrP illepic@direct.illepic.com:webapps/downfall_drupal/ ./
 
 DB dump from hosting webfaction/webapps/downfall_drupal/sites/www.downfallguild.org:
