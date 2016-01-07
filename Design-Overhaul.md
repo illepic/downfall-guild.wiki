@@ -34,7 +34,7 @@ We're looking for something light, clean, and responsive. This site *will* use F
 
 ## Overall Design
 
-1. Colors: http://codepen.io/JonasB/pen/PwWXqg
+1. Colors: http://codepen.io/JonasB/pen/PwWXqg, http://codepen.io/colewaldrip/pen/bdZVGd
 1. https://apiary.io/
 1. http://benmildren.com/projects/flat-ui-colors/index.html
 1. Treehouse is best: https://teamtreehouse.com/forum
