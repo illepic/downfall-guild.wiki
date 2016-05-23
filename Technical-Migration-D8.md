@@ -1,3 +1,5 @@
+# Most of this is outdated. See README.md at root for updated instructions.
+
 ## Approach
 Using migrate, migrate_upgrade, migrate_tools, migrate_plus and this guide: https://www.drupal.org/node/2257723
 
